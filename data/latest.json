@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T10:45:08.312270+00:00",
+  "generated_at": "2026-12-24T17:51:40.196183+00:00",
   "count": 221,
   "taxonomy_version": 4,
   "interest_profile_version": 4,
@@ -205,7 +205,7 @@
       "signals": {
         "direct_interest": 7.35,
         "related_interest": 0.0,
-        "freshness": 0.919,
+        "freshness": 0.917,
         "source_priority": 0.85
       },
       "recommendation_reason": "direct",
@@ -216,7 +216,7 @@
         "signals": 2.85,
         "combinations": 1.6
       },
-      "rank_score": 9.09,
+      "rank_score": 9.08,
       "matched_interests": [
         "embedded_devices"
       ],
@@ -280,7 +280,7 @@
       "signals": {
         "direct_interest": 5.8,
         "related_interest": 0.0,
-        "freshness": 0.99,
+        "freshness": 0.989,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -347,7 +347,7 @@
       "signals": {
         "direct_interest": 4.93,
         "related_interest": 0.0,
-        "freshness": 0.95,
+        "freshness": 0.947,
         "source_priority": 0.85
       },
       "recommendation_reason": "direct",
@@ -358,7 +358,7 @@
         "signals": 2.03,
         "combinations": 0.0
       },
-      "rank_score": 6.89,
+      "rank_score": 6.88,
       "matched_interests": [
         "embedded_devices"
       ],
@@ -421,7 +421,7 @@
       "signals": {
         "direct_interest": 4.6,
         "related_interest": 0.0,
-        "freshness": 0.986,
+        "freshness": 0.984,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -498,7 +498,7 @@
       "signals": {
         "direct_interest": 4.21,
         "related_interest": 0.0,
-        "freshness": 0.98,
+        "freshness": 0.977,
         "source_priority": 0.85
       },
       "recommendation_reason": "direct",
@@ -509,7 +509,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 6.3,
+      "rank_score": 6.29,
       "matched_interests": [
         "llm_ai_tools",
         "apple_ecosystem",
@@ -574,7 +574,7 @@
       "signals": {
         "direct_interest": 4.0,
         "related_interest": 0.0,
-        "freshness": 0.979,
+        "freshness": 0.976,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -585,7 +585,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 6.11,
+      "rank_score": 6.1,
       "matched_interests": [
         "llm_ai_tools",
         "ai_coding",
@@ -650,7 +650,7 @@
       "signals": {
         "direct_interest": 4.02,
         "related_interest": 0.0,
-        "freshness": 0.906,
+        "freshness": 0.905,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -675,73 +675,6 @@
       "image_url": "https://obsidian.md/images/banner.png",
       "title_ja": "Obsidian 1.16.0デスクトップ(ほぼアクセス)",
       "summary_ja": "このアップデートでは、日付と時刻のピッカーをフォーマット設定、新しいメモのデフォルトテンプレート、タグの名前変更、およびスタートアップの高速化を紹介します。 日付ピッカーとフォーマット設定 日付と時間プロパティは現在、あなたのテーマに従うカレンダーと時間ピッカーを持っています。 選択したフォーマットで日付を入力するか、カレンダーとtから選ぶ"
-    },
-    {
-      "id": "be4371cedc3443d1",
-      "title": "Pairing Gemini 4 Neon, Nano Banana 3, and Claude Fable 5.2 for Better Landing Pages",
-      "url": "https://openrouter.ai/blog/tutorials/multi-model-landing-page-mcp/",
-      "summary": "When you ask one model to build a landing page, you usually get performative AI slop and generic layouts. Here is how we paired Gemini 4 Neon, Nano Banana 3, and Claude Fable 5.2 inside one agent via OpenRouter MCP, the prompt we used for a physical product, and how to iterate on it with your own taste.",
-      "published_at": "2026-12-10T00:00:00+00:00",
-      "source": "OpenRouter Blog",
-      "source_id": "openrouter_blog",
-      "source_kind": "official",
-      "source_category": "ai",
-      "genre": "ai",
-      "primary_category": "ai",
-      "topics": [
-        {
-          "id": "llm_ai_tools",
-          "score": 0.917
-        },
-        {
-          "id": "ai_agents_automation",
-          "score": 0.25
-        }
-      ],
-      "topic_ids": [
-        "llm_ai_tools",
-        "ai_agents_automation"
-      ],
-      "topic_labels": [
-        "AIツール・サービス",
-        "AIエージェント・自動化"
-      ],
-      "topic_scores": {
-        "llm_ai_tools": 0.917,
-        "ai_agents_automation": 0.25
-      },
-      "matched_signals": [],
-      "positive_signals": [],
-      "matched_combinations": [],
-      "content_type": "news",
-      "item_type": "news",
-      "reading_depth": "standard",
-      "signals": {
-        "direct_interest": 3.76,
-        "related_interest": 0.0,
-        "freshness": 0.88,
-        "source_priority": 0.95
-      },
-      "recommendation_reason": "direct",
-      "interest_score": 3.76,
-      "score": 3.76,
-      "score_components": {
-        "topics": 3.76,
-        "signals": 0.0,
-        "combinations": 0.0
-      },
-      "rank_score": 5.51,
-      "matched_interests": [
-        "llm_ai_tools",
-        "ai_agents_automation"
-      ],
-      "matched_labels": [
-        "AIツール・サービス",
-        "AIエージェント・自動化"
-      ],
-      "image_url": "https://openrouter.ai/blog/images/multi-model-landing-page-mcp.png",
-      "title_ja": "Gemini 4 Neon、Nano Banana 3、Claude Fable 5.2 をペアリングし、より優れたランディングページ",
-      "summary_ja": "ランディングページを作成するために1つのモデルを尋ねると、通常、実行型AIスロップと一般的なレイアウトを取得します。 ここでは、Gemini 4 Neon、Nano Banana 3、Claude Fable 5.2をOpenRouter MCP、物理的な製品に使用されるプロンプト、および独自の味で反復する方法を組み合わせました。"
     },
     {
       "id": "c4e7c0f7727b7e1c",
@@ -793,7 +726,7 @@
       "signals": {
         "direct_interest": 3.35,
         "related_interest": 0.0,
-        "freshness": 0.99,
+        "freshness": 0.989,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -818,6 +751,73 @@
       "image_url": "https://obsidian.md/images/banner.png",
       "title_ja": "Obsidian 1.16 モバイル (公開)",
       "summary_ja": "すべての新機能とバグ修正をObsidian Desktop v1.16.2 まで含まれています。 このアップデートでは、ネイティブモバイルインターフェイス、フォーマットキーボード、Markdown Gamepad、組み込みスキャンと描画、クイックキャプチャ、ボイスキャプチャ、Android、カスタマイズ可能なナビゲーションとエディタツールバー、およびiPhone Duoのサポートを紹介します。 ネイティヴ"
+    },
+    {
+      "id": "be4371cedc3443d1",
+      "title": "Pairing Gemini 4 Neon, Nano Banana 3, and Claude Fable 5.2 for Better Landing Pages",
+      "url": "https://openrouter.ai/blog/tutorials/multi-model-landing-page-mcp/",
+      "summary": "When you ask one model to build a landing page, you usually get performative AI slop and generic layouts. Here is how we paired Gemini 4 Neon, Nano Banana 3, and Claude Fable 5.2 inside one agent via OpenRouter MCP, the prompt we used for a physical product, and how to iterate on it with your own taste.",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "source": "OpenRouter Blog",
+      "source_id": "openrouter_blog",
+      "source_kind": "official",
+      "source_category": "ai",
+      "genre": "ai",
+      "primary_category": "ai",
+      "topics": [
+        {
+          "id": "llm_ai_tools",
+          "score": 0.917
+        },
+        {
+          "id": "ai_agents_automation",
+          "score": 0.25
+        }
+      ],
+      "topic_ids": [
+        "llm_ai_tools",
+        "ai_agents_automation"
+      ],
+      "topic_labels": [
+        "AIツール・サービス",
+        "AIエージェント・自動化"
+      ],
+      "topic_scores": {
+        "llm_ai_tools": 0.917,
+        "ai_agents_automation": 0.25
+      },
+      "matched_signals": [],
+      "positive_signals": [],
+      "matched_combinations": [],
+      "content_type": "news",
+      "item_type": "news",
+      "reading_depth": "standard",
+      "signals": {
+        "direct_interest": 3.76,
+        "related_interest": 0.0,
+        "freshness": 0.877,
+        "source_priority": 0.95
+      },
+      "recommendation_reason": "direct",
+      "interest_score": 3.76,
+      "score": 3.76,
+      "score_components": {
+        "topics": 3.76,
+        "signals": 0.0,
+        "combinations": 0.0
+      },
+      "rank_score": 5.5,
+      "matched_interests": [
+        "llm_ai_tools",
+        "ai_agents_automation"
+      ],
+      "matched_labels": [
+        "AIツール・サービス",
+        "AIエージェント・自動化"
+      ],
+      "image_url": "https://openrouter.ai/blog/images/multi-model-landing-page-mcp.png",
+      "title_ja": "Gemini 4 Neon、Nano Banana 3、Claude Fable 5.2 をペアリングし、より優れたランディングページ",
+      "summary_ja": "ランディングページを作成するために1つのモデルを尋ねると、通常、実行型AIスロップと一般的なレイアウトを取得します。 ここでは、Gemini 4 Neon、Nano Banana 3、Claude Fable 5.2をOpenRouter MCP、物理的な製品に使用されるプロンプト、および独自の味で反復する方法を組み合わせました。"
     },
     {
       "id": "eee8f6c59bbac813",
@@ -862,7 +862,7 @@
       "signals": {
         "direct_interest": 3.45,
         "related_interest": 0.0,
-        "freshness": 0.927,
+        "freshness": 0.924,
         "source_priority": 0.75
       },
       "recommendation_reason": "direct",
@@ -873,7 +873,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 5.34,
+      "rank_score": 5.33,
       "matched_interests": [
         "ai_coding",
         "github_devops"
@@ -936,7 +936,7 @@
       "signals": {
         "direct_interest": 3.35,
         "related_interest": 0.0,
-        "freshness": 0.936,
+        "freshness": 0.934,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -1012,7 +1012,7 @@
       "signals": {
         "direct_interest": 3.16,
         "related_interest": 0.0,
-        "freshness": 0.986,
+        "freshness": 0.984,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -1088,7 +1088,7 @@
       "signals": {
         "direct_interest": 3.35,
         "related_interest": 0.0,
-        "freshness": 0.906,
+        "freshness": 0.905,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -1164,7 +1164,7 @@
       "signals": {
         "direct_interest": 3.0,
         "related_interest": 0.0,
-        "freshness": 0.976,
+        "freshness": 0.974,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -1175,7 +1175,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 5.11,
+      "rank_score": 5.1,
       "matched_interests": [
         "ai_coding",
         "github_devops",
@@ -1233,7 +1233,7 @@
       "signals": {
         "direct_interest": 3.1,
         "related_interest": 0.0,
-        "freshness": 0.913,
+        "freshness": 0.91,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -1300,7 +1300,7 @@
       "signals": {
         "direct_interest": 2.95,
         "related_interest": 0.0,
-        "freshness": 0.949,
+        "freshness": 0.946,
         "source_priority": 0.85
       },
       "recommendation_reason": "direct",
@@ -1311,7 +1311,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 4.95,
+      "rank_score": 4.94,
       "matched_interests": [
         "llm_ai_tools",
         "ai_coding"
@@ -1374,7 +1374,7 @@
       "signals": {
         "direct_interest": 2.82,
         "related_interest": 0.0,
-        "freshness": 0.936,
+        "freshness": 0.934,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -1450,7 +1450,7 @@
       "signals": {
         "direct_interest": 2.7,
         "related_interest": 0.0,
-        "freshness": 0.963,
+        "freshness": 0.96,
         "source_priority": 0.85
       },
       "recommendation_reason": "direct",
@@ -1461,7 +1461,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 4.75,
+      "rank_score": 4.74,
       "matched_interests": [
         "github_devops",
         "ai_coding",
@@ -1519,7 +1519,7 @@
       "signals": {
         "direct_interest": 2.95,
         "related_interest": 0.0,
-        "freshness": 0.855,
+        "freshness": 0.852,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -1530,7 +1530,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 4.66,
+      "rank_score": 4.65,
       "matched_interests": [
         "llm_ai_tools",
         "ai_coding"
@@ -1586,7 +1586,7 @@
       "signals": {
         "direct_interest": 2.97,
         "related_interest": 0.0,
-        "freshness": 0.823,
+        "freshness": 0.822,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -1653,7 +1653,7 @@
       "signals": {
         "direct_interest": 2.45,
         "related_interest": 0.0,
-        "freshness": 0.946,
+        "freshness": 0.944,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -1720,7 +1720,7 @@
       "signals": {
         "direct_interest": 2.42,
         "related_interest": 0.0,
-        "freshness": 0.949,
+        "freshness": 0.947,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -1731,7 +1731,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 4.46,
+      "rank_score": 4.45,
       "matched_interests": [
         "llm_ai_tools",
         "programming"
@@ -1794,7 +1794,7 @@
       "signals": {
         "direct_interest": 2.36,
         "related_interest": 0.0,
-        "freshness": 0.973,
+        "freshness": 0.971,
         "source_priority": 0.85
       },
       "recommendation_reason": "direct",
@@ -1805,7 +1805,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 4.45,
+      "rank_score": 4.44,
       "matched_interests": [
         "ai_coding",
         "programming",
@@ -1818,7 +1818,7 @@
       ],
       "image_url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
       "title_ja": "ユーザ認証 URL を Safehttpx で取得およびストリーミング",
-      "summary_ja": "リサーチ:Webアプリケーション内でユーザ認証されたURLを安全に取得し、ストリーミングすることで、Webアプリケーション内でユーザ認証されたHTTPリクエストが驚くほど問題になります。 サーバ側のリクエスト・フォージェリのような攻撃を考慮する必要があります。攻撃者は、サーバーを使用して、そうでなければできないものへのアクセスをプロキシする"
+      "summary_ja": "研究:Webアプリケーション内でユーザ認証されたURLを安全に取得し、ストリーミングし、Webアプリケーション内でユーザ認証されたHTTPリクエストをWebアプリケーション内で行うことは驚くべき問題です。 サーバ側リクエストの偽造のような攻撃を考慮する必要があります。攻撃者はサーバーを使用して、そうでなければできないものへのアクセスをプロキシする"
     },
     {
       "id": "f4d0e717ecf7ab2a",
@@ -1863,7 +1863,7 @@
       "signals": {
         "direct_interest": 2.97,
         "related_interest": 0.0,
-        "freshness": 0.786,
+        "freshness": 0.784,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -1885,7 +1885,7 @@
       ],
       "image_url": "https://obsidian.md/images/banner.png",
       "title_ja": "Obsidian 1.15.1 デスクトップ(ほぼアクセス)",
-      "summary_ja": "クエリに最適なマッチに基づいてメモをソートするRelevanceソートオプションを追加しました。 他のビューでフィルターを検索して検索(バックリンク、アウトライン、ブックマークなど)すると、アクセントが無視されるので、カフェではカフェが見つかります。 検索と提案は、 o 、 l、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、"
+      "summary_ja": "クエリのベストマッチに基づいてメモをソートするRelevanceソートオプションを追加しました。 他のビューでフィルターを検索して検索(バックリンク、アウトライン、ブックマークなど)すると、アクセントが無視されるので、カフェではカフェが見つかります。 検索と提案は、 o 、 l、 、 、 、 、 、 o 、 l、 d 、 、 h 、 i 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、 、"
     },
     {
       "id": "7e105a5042da0642",
@@ -1937,7 +1937,7 @@
       "signals": {
         "direct_interest": 2.82,
         "related_interest": 0.0,
-        "freshness": 0.823,
+        "freshness": 0.822,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -1961,7 +1961,7 @@
       ],
       "image_url": "https://obsidian.md/images/banner.png",
       "title_ja": "Obsidian 1.15.1 モバイル (公開)",
-      "summary_ja": "すべての新機能とバグは、Obsidian Desktop v1.15.1 まで修正します。 Webビューアコアプラグインを追加しました。 外部リンクを開くと、その設定で、Webページへのリンクがアプリ内ブラウザで開き、メモを上回ります。 Android: ノートのコンテンツを表示するビューノートホーム画面ウィジェットを追加,"
+      "summary_ja": "すべての新機能とバグは、Obsidian Desktop v1.15.1 まで修正します。 Webビューアコアプラグインを追加しました。 外部リンクを開くと、設定がオンになっているため、Webページへのリンクはアプリ内ブラウザで開き、メモを上回ります。 Android: ノートのコンテンツを表示するビューノートホーム画面ウィジェットを追加,"
     },
     {
       "id": "76927d0ab88ff0ba",
@@ -2006,7 +2006,7 @@
       "signals": {
         "direct_interest": 2.65,
         "related_interest": 0.0,
-        "freshness": 0.876,
+        "freshness": 0.873,
         "source_priority": 0.85
       },
       "recommendation_reason": "direct",
@@ -2163,7 +2163,7 @@
       "signals": {
         "direct_interest": 2.82,
         "related_interest": 0.0,
-        "freshness": 0.786,
+        "freshness": 0.784,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -2187,81 +2187,14 @@
       ],
       "image_url": "https://obsidian.md/images/banner.png",
       "title_ja": "オブシディアン 1.15.1 モバイル(早期アクセス)",
-      "summary_ja": "すべての新機能とバグは、Obsidian Desktop v1.15.1 まで修正します。 Webビューアコアプラグインを追加しました。 外部リンクを開くと、その設定で、Webページへのリンクがアプリ内ブラウザで開き、メモを上回ります。 Android: ノートのコンテンツを表示するビューノートホーム画面ウィジェットを追加,"
+      "summary_ja": "すべての新機能とバグは、Obsidian Desktop v1.15.1 まで修正します。 Webビューアコアプラグインを追加しました。 外部リンクを開くと、設定がオンになっているため、Webページへのリンクはアプリ内ブラウザで開き、メモを上回ります。 Android: ノートのコンテンツを表示するビューノートホーム画面ウィジェットを追加,"
     },
     {
-      "id": "38cc7d8c9b420f57",
-      "title": "GitHub Copilot models deprecated on December 18, 2026",
-      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
-      "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot models deprecated on December 18, 2026 appeared first on The GitHub Blog .",
-      "published_at": "2026-12-18T19:18:01+00:00",
-      "source": "GitHub Changelog",
-      "source_id": "github_changelog",
-      "source_kind": "official",
-      "source_category": "software",
-      "genre": "ai",
-      "primary_category": "ai",
-      "topics": [
-        {
-          "id": "ai_coding",
-          "score": 0.333
-        },
-        {
-          "id": "github_devops",
-          "score": 0.333
-        }
-      ],
-      "topic_ids": [
-        "ai_coding",
-        "github_devops"
-      ],
-      "topic_labels": [
-        "AI開発・コーディング",
-        "GitHub・Actions"
-      ],
-      "topic_scores": {
-        "ai_coding": 0.333,
-        "github_devops": 0.333
-      },
-      "matched_signals": [],
-      "positive_signals": [],
-      "matched_combinations": [],
-      "content_type": "release",
-      "item_type": "release",
-      "reading_depth": "standard",
-      "signals": {
-        "direct_interest": 2.25,
-        "related_interest": 0.0,
-        "freshness": 0.953,
-        "source_priority": 0.95
-      },
-      "recommendation_reason": "direct",
-      "interest_score": 2.25,
-      "score": 2.25,
-      "score_components": {
-        "topics": 2.25,
-        "signals": 0.0,
-        "combinations": 0.0
-      },
-      "rank_score": 4.3,
-      "matched_interests": [
-        "ai_coding",
-        "github_devops"
-      ],
-      "matched_labels": [
-        "AI開発・コーディング",
-        "GitHub・Actions"
-      ],
-      "image_url": "https://blog.github.com/changelog-social/deprecations.jpg",
-      "title_ja": "GitHub Copilot モデルは 2026年12月18日に非推奨",
-      "summary_ja": "現在、2026年12月18日時点で、GitHub Copilot体験(Copilotチャット、インライン編集、依頼、エージェントモード、コード補完を含む)の全モデルを廃止しました。 GitHub Copilot が 12 月 18, 2026 で非推奨のモデルを GitHub Blog に投稿しました。"
-    },
-    {
-      "id": "aa1c09cedd4582ab",
-      "title": "Did OpenAI just ban Codex from composing music through code?",
-      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-      "summary": "Article URL: https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/ Comments URL: https://news.ycombinator.com/item?id=51033607 Points: 106 # Comments: 41",
-      "published_at": "2026-12-24T05:23:39+00:00",
+      "id": "13adb0e07114fbd4",
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "summary": "Article URL: https://www.reddit.com/r/codex/s/Tgrc4tzo4a Comments URL: https://news.ycombinator.com/item?id=51036911 Points: 313 # Comments: 176",
+      "published_at": "2026-12-24T12:47:51+00:00",
       "source": "Hacker News via HNRSS",
       "source_id": "hacker_news",
       "source_kind": "community",
@@ -2319,8 +2252,75 @@
         "AI開発・コーディング",
         "AIツール・サービス"
       ],
-      "title_ja": "OpenAIはコードを通して音楽を作曲するコーデックスを禁止しましたか?",
-      "summary_ja": "記事のURL: https://www.reddit.com/r/codex/comments/1ysbqke/did openai just ban codex from compos music/ 注釈 URL: https://news.ycombinator.com/item?id=51033607 ポイント: 106 #コメント: 41"
+      "title_ja": "OpenAIはコーデックスで作曲を禁止しました",
+      "summary_ja": "記事のURL: https://www.reddit.com/r/codex/s/Tgrc4tzo4a コメント URL: https://news.ycombinator.com/item?id=51036911 ポイント: 313 # コメント: 176"
+    },
+    {
+      "id": "38cc7d8c9b420f57",
+      "title": "GitHub Copilot models deprecated on December 18, 2026",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+      "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot models deprecated on December 18, 2026 appeared first on The GitHub Blog .",
+      "published_at": "2026-12-18T19:18:01+00:00",
+      "source": "GitHub Changelog",
+      "source_id": "github_changelog",
+      "source_kind": "official",
+      "source_category": "software",
+      "genre": "ai",
+      "primary_category": "ai",
+      "topics": [
+        {
+          "id": "ai_coding",
+          "score": 0.333
+        },
+        {
+          "id": "github_devops",
+          "score": 0.333
+        }
+      ],
+      "topic_ids": [
+        "ai_coding",
+        "github_devops"
+      ],
+      "topic_labels": [
+        "AI開発・コーディング",
+        "GitHub・Actions"
+      ],
+      "topic_scores": {
+        "ai_coding": 0.333,
+        "github_devops": 0.333
+      },
+      "matched_signals": [],
+      "positive_signals": [],
+      "matched_combinations": [],
+      "content_type": "release",
+      "item_type": "release",
+      "reading_depth": "standard",
+      "signals": {
+        "direct_interest": 2.25,
+        "related_interest": 0.0,
+        "freshness": 0.95,
+        "source_priority": 0.95
+      },
+      "recommendation_reason": "direct",
+      "interest_score": 2.25,
+      "score": 2.25,
+      "score_components": {
+        "topics": 2.25,
+        "signals": 0.0,
+        "combinations": 0.0
+      },
+      "rank_score": 4.29,
+      "matched_interests": [
+        "ai_coding",
+        "github_devops"
+      ],
+      "matched_labels": [
+        "AI開発・コーディング",
+        "GitHub・Actions"
+      ],
+      "image_url": "https://blog.github.com/changelog-social/deprecations.jpg",
+      "title_ja": "GitHub Copilot モデルは 2026年12月18日に非推奨",
+      "summary_ja": "現在、2026年12月18日時点で、GitHub Copilot体験(Copilotチャット、インライン編集、依頼、エージェントモード、コード補完を含む)の全モデルを廃止しました。 GitHub Copilot が 12 月 18, 2026 で非推奨のモデルを GitHub Blog に投稿しました。"
     },
     {
       "id": "fe3f36bbd2febbe7",
@@ -2365,7 +2365,7 @@
       "signals": {
         "direct_interest": 2.25,
         "related_interest": 0.0,
-        "freshness": 0.946,
+        "freshness": 0.944,
         "source_priority": 0.75
       },
       "recommendation_reason": "direct",
@@ -2376,7 +2376,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 4.24,
+      "rank_score": 4.23,
       "matched_interests": [
         "ai_coding",
         "github_devops"
@@ -2432,7 +2432,7 @@
       "signals": {
         "direct_interest": 2.25,
         "related_interest": 0.0,
-        "freshness": 0.936,
+        "freshness": 0.933,
         "source_priority": 0.75
       },
       "recommendation_reason": "direct",
@@ -2443,7 +2443,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 4.21,
+      "rank_score": 4.2,
       "matched_interests": [
         "ai_coding",
         "github_devops"
@@ -2506,7 +2506,7 @@
       "signals": {
         "direct_interest": 3.16,
         "related_interest": 0.0,
-        "freshness": 0.665,
+        "freshness": 0.664,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -2530,7 +2530,7 @@
       ],
       "image_url": "https://obsidian.md/images/banner.png",
       "title_ja": "Obsidian 1.14 モバイル (公開)",
-      "summary_ja": "Obsidianデスクトップ v1.14.4 まで、すべての新機能とバグ修正が含まれています。 お問い合わせ あなたの好きなプラグイン、テーマ、ツール、およびObsidianを使用する方法について教えてください:Obsidian 2026調査の状態を取ります。 iOS 26でクイックキャプチャ、クイックキャプチャを使用すると、ロック画面、コントロールから即座にメモを作成できます"
+      "summary_ja": "Obsidianデスクトップ v1.14.4 まで、すべての新機能とバグ修正が含まれています。 お問い合わせ あなたの好きなプラグイン、テーマ、ツール、およびObsidianを使用する方法を教えてください。Obsidian 2026調査の状態を調べます。 iOS 26でクイックキャプチャ、クイックキャプチャを使用すると、ロック画面、コントロールから即座にメモを作成できます"
     },
     {
       "id": "ccb56fdf204dba62",
@@ -2575,7 +2575,7 @@
       "signals": {
         "direct_interest": 2.1,
         "related_interest": 0.0,
-        "freshness": 0.952,
+        "freshness": 0.949,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -2586,7 +2586,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 4.14,
+      "rank_score": 4.13,
       "matched_interests": [
         "ai_agents_automation",
         "llm_ai_tools"
@@ -2723,7 +2723,7 @@
       "signals": {
         "direct_interest": 1.9,
         "related_interest": 0.0,
-        "freshness": 0.992,
+        "freshness": 0.989,
         "source_priority": 0.85
       },
       "recommendation_reason": "direct",
@@ -2734,7 +2734,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 4.05,
+      "rank_score": 4.04,
       "matched_interests": [
         "llm_ai_tools",
         "ai_coding"
@@ -2790,7 +2790,7 @@
       "signals": {
         "direct_interest": 1.76,
         "related_interest": 0.0,
-        "freshness": 0.988,
+        "freshness": 0.985,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -2801,7 +2801,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.93,
+      "rank_score": 3.92,
       "matched_interests": [
         "llm_ai_tools",
         "ai_agents_automation"
@@ -2857,7 +2857,7 @@
       "signals": {
         "direct_interest": 1.76,
         "related_interest": 0.0,
-        "freshness": 0.988,
+        "freshness": 0.985,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -2868,7 +2868,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.93,
+      "rank_score": 3.92,
       "matched_interests": [
         "ai_agents_automation",
         "llm_ai_tools"
@@ -2924,7 +2924,7 @@
       "signals": {
         "direct_interest": 1.9,
         "related_interest": 0.0,
-        "freshness": 0.938,
+        "freshness": 0.935,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -2984,7 +2984,7 @@
       "signals": {
         "direct_interest": 1.84,
         "related_interest": 0.0,
-        "freshness": 0.953,
+        "freshness": 0.95,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -2995,7 +2995,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.9,
+      "rank_score": 3.89,
       "matched_interests": [
         "github_devops"
       ],
@@ -3042,7 +3042,7 @@
       "signals": {
         "direct_interest": 1.75,
         "related_interest": 0.0,
-        "freshness": 0.988,
+        "freshness": 0.985,
         "source_priority": 0.85
       },
       "recommendation_reason": "direct",
@@ -3053,7 +3053,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.89,
+      "rank_score": 3.88,
       "matched_interests": [
         "llm_ai_tools"
       ],
@@ -3107,7 +3107,7 @@
       "signals": {
         "direct_interest": 1.76,
         "related_interest": 0.0,
-        "freshness": 0.973,
+        "freshness": 0.971,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -3118,7 +3118,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.89,
+      "rank_score": 3.88,
       "matched_interests": [
         "llm_ai_tools",
         "ai_agents_automation"
@@ -3174,7 +3174,7 @@
       "signals": {
         "direct_interest": 1.76,
         "related_interest": 0.0,
-        "freshness": 0.971,
+        "freshness": 0.969,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -3185,7 +3185,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.88,
+      "rank_score": 3.87,
       "matched_interests": [
         "llm_ai_tools",
         "ai_agents_automation"
@@ -3248,7 +3248,7 @@
       "signals": {
         "direct_interest": 2.82,
         "related_interest": 0.0,
-        "freshness": 0.64,
+        "freshness": 0.639,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -3317,7 +3317,7 @@
       "signals": {
         "direct_interest": 1.76,
         "related_interest": 0.0,
-        "freshness": 0.946,
+        "freshness": 0.944,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -3328,7 +3328,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.81,
+      "rank_score": 3.8,
       "matched_interests": [
         "llm_ai_tools",
         "ai_agents_automation"
@@ -3384,7 +3384,7 @@
       "signals": {
         "direct_interest": 1.76,
         "related_interest": 0.0,
-        "freshness": 0.93,
+        "freshness": 0.927,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -3451,7 +3451,7 @@
       "signals": {
         "direct_interest": 1.76,
         "related_interest": 0.0,
-        "freshness": 0.928,
+        "freshness": 0.925,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -3462,7 +3462,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.76,
+      "rank_score": 3.75,
       "matched_interests": [
         "llm_ai_tools",
         "ai_agents_automation"
@@ -3518,7 +3518,7 @@
       "signals": {
         "direct_interest": 1.65,
         "related_interest": 0.0,
-        "freshness": 0.95,
+        "freshness": 0.948,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -3585,7 +3585,7 @@
       "signals": {
         "direct_interest": 1.8,
         "related_interest": 0.0,
-        "freshness": 0.887,
+        "freshness": 0.885,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -3652,7 +3652,7 @@
       "signals": {
         "direct_interest": 1.65,
         "related_interest": 0.0,
-        "freshness": 0.93,
+        "freshness": 0.927,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -3663,7 +3663,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.66,
+      "rank_score": 3.65,
       "matched_interests": [
         "ai_coding",
         "llm_ai_tools"
@@ -3719,7 +3719,7 @@
       "signals": {
         "direct_interest": 1.95,
         "related_interest": 0.0,
-        "freshness": 0.83,
+        "freshness": 0.827,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -3730,7 +3730,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.65,
+      "rank_score": 3.64,
       "matched_interests": [
         "ai_coding",
         "llm_ai_tools"
@@ -3786,7 +3786,7 @@
       "signals": {
         "direct_interest": 2.04,
         "related_interest": 0.0,
-        "freshness": 0.781,
+        "freshness": 0.78,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -3853,7 +3853,7 @@
       "signals": {
         "direct_interest": 2.04,
         "related_interest": 0.0,
-        "freshness": 0.781,
+        "freshness": 0.78,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -3913,7 +3913,7 @@
       "signals": {
         "direct_interest": 1.45,
         "related_interest": 0.0,
-        "freshness": 0.943,
+        "freshness": 0.94,
         "source_priority": 0.85
       },
       "recommendation_reason": "direct",
@@ -3924,7 +3924,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.47,
+      "rank_score": 3.46,
       "matched_interests": [
         "embedded_devices"
       ],
@@ -3977,7 +3977,7 @@
       "signals": {
         "direct_interest": 2.04,
         "related_interest": 0.0,
-        "freshness": 0.736,
+        "freshness": 0.734,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -3988,7 +3988,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.46,
+      "rank_score": 3.45,
       "matched_interests": [
         "obsidian_pkm",
         "apple_ecosystem"
@@ -4044,7 +4044,7 @@
       "signals": {
         "direct_interest": 2.04,
         "related_interest": 0.0,
-        "freshness": 0.736,
+        "freshness": 0.734,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -4055,7 +4055,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.46,
+      "rank_score": 3.45,
       "matched_interests": [
         "obsidian_pkm",
         "apple_ecosystem"
@@ -4067,64 +4067,6 @@
       "image_url": "https://obsidian.md/images/banner.png",
       "title_ja": "Obsidian 1.15.0デスクトップ(ほぼアクセス)",
       "summary_ja": "このアップデートは、テーマに合ったマーメイドダイアグラム、ベース内の再オーダー可能なフィルタ、および見出しの下にコンテンツを追加するための新しいURIおよびCLIコマンドを高速化します。 ダイアグラムとチャート Mermaid ダイアグラムとチャートは、最新の Mermaid 12.1.0 構文と互換性のある新しいライブラリ Pele を使用してレンダリングされます。 図は現在、apache"
-    },
-    {
-      "id": "09eb866e8724fde6",
-      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-      "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 172 # Comments: 83",
-      "published_at": "2026-12-23T19:56:25+00:00",
-      "source": "Hacker News via HNRSS",
-      "source_id": "hacker_news",
-      "source_kind": "community",
-      "source_category": "other",
-      "genre": "ai",
-      "primary_category": "ai",
-      "topics": [
-        {
-          "id": "ai_agents_automation",
-          "score": 0.333
-        }
-      ],
-      "topic_ids": [
-        "ai_agents_automation"
-      ],
-      "topic_labels": [
-        "AIエージェント・自動化"
-      ],
-      "topic_scores": {
-        "ai_agents_automation": 0.333
-      },
-      "matched_signals": [],
-      "positive_signals": [],
-      "matched_combinations": [],
-      "content_type": "news",
-      "item_type": "news",
-      "reading_depth": "standard",
-      "signals": {
-        "direct_interest": 1.35,
-        "related_interest": 0.0,
-        "freshness": 0.995,
-        "source_priority": 0.5
-      },
-      "recommendation_reason": "direct",
-      "interest_score": 1.35,
-      "score": 1.35,
-      "score_components": {
-        "topics": 1.35,
-        "signals": 0.0,
-        "combinations": 0.0
-      },
-      "rank_score": 3.44,
-      "matched_interests": [
-        "ai_agents_automation"
-      ],
-      "matched_labels": [
-        "AIエージェント・自動化"
-      ],
-      "image_url": "https://e2b.dev/api/og?title=Firecracker%20vs.%20gVisor%20for%20AI%20Agent%20Sandboxes",
-      "title_ja": "ファイアークラッカー対AIエージェントサンドボックス用GVisor",
-      "summary_ja": "記事のURL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes 注釈 URL: https://news.ycombinator.com/item?id=51028083 ポイント: 172 # コメント: 83"
     },
     {
       "id": "b7e95f6eecc906e1",
@@ -4162,7 +4104,7 @@
       "signals": {
         "direct_interest": 1.25,
         "related_interest": 0.0,
-        "freshness": 0.986,
+        "freshness": 0.984,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -4220,7 +4162,7 @@
       "signals": {
         "direct_interest": 1.35,
         "related_interest": 0.0,
-        "freshness": 0.953,
+        "freshness": 0.951,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -4231,7 +4173,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.41,
+      "rank_score": 3.4,
       "matched_interests": [
         "ai_agents_automation"
       ],
@@ -4278,7 +4220,7 @@
       "signals": {
         "direct_interest": 1.25,
         "related_interest": 0.0,
-        "freshness": 0.999,
+        "freshness": 0.997,
         "source_priority": 0.65
       },
       "recommendation_reason": "direct",
@@ -4289,7 +4231,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.38,
+      "rank_score": 3.37,
       "matched_interests": [
         "3d_printing"
       ],
@@ -4343,7 +4285,7 @@
       "signals": {
         "direct_interest": 1.54,
         "related_interest": 0.0,
-        "freshness": 0.863,
+        "freshness": 0.86,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -4354,7 +4296,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.36,
+      "rank_score": 3.35,
       "matched_interests": [
         "llm_ai_tools",
         "github_devops"
@@ -4410,7 +4352,7 @@
       "signals": {
         "direct_interest": 1.8,
         "related_interest": 0.0,
-        "freshness": 0.771,
+        "freshness": 0.768,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -4421,7 +4363,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.36,
+      "rank_score": 3.35,
       "matched_interests": [
         "input_devices",
         "maker_projects"
@@ -4470,7 +4412,7 @@
       "signals": {
         "direct_interest": 1.45,
         "related_interest": 0.0,
-        "freshness": 0.891,
+        "freshness": 0.889,
         "source_priority": 0.85
       },
       "recommendation_reason": "direct",
@@ -4481,7 +4423,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.33,
+      "rank_score": 3.32,
       "matched_interests": [
         "embedded_devices"
       ],
@@ -4527,7 +4469,7 @@
       "signals": {
         "direct_interest": 1.31,
         "related_interest": 0.0,
-        "freshness": 0.928,
+        "freshness": 0.925,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -4585,7 +4527,7 @@
       "signals": {
         "direct_interest": 1.31,
         "related_interest": 0.0,
-        "freshness": 0.919,
+        "freshness": 0.916,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -4596,7 +4538,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.28,
+      "rank_score": 3.27,
       "matched_interests": [
         "apple_ecosystem"
       ],
@@ -4650,7 +4592,7 @@
       "signals": {
         "direct_interest": 2.04,
         "related_interest": 0.0,
-        "freshness": 0.665,
+        "freshness": 0.664,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -4710,7 +4652,7 @@
       "signals": {
         "direct_interest": 1.45,
         "related_interest": 0.0,
-        "freshness": 0.856,
+        "freshness": 0.854,
         "source_priority": 0.85
       },
       "recommendation_reason": "direct",
@@ -4721,7 +4663,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.24,
+      "rank_score": 3.23,
       "matched_interests": [
         "embedded_devices"
       ],
@@ -4774,7 +4716,7 @@
       "signals": {
         "direct_interest": 1.8,
         "related_interest": 0.0,
-        "freshness": 0.721,
+        "freshness": 0.718,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -4834,7 +4776,7 @@
       "signals": {
         "direct_interest": 1.05,
         "related_interest": 0.0,
-        "freshness": 0.979,
+        "freshness": 0.977,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -4845,7 +4787,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.19,
+      "rank_score": 3.18,
       "matched_interests": [
         "github_devops"
       ],
@@ -4855,63 +4797,6 @@
       "image_url": "https://blog.github.com/changelog-social/improvements.jpg",
       "title_ja": "メール通知は github.com で修正",
       "summary_ja": "メールヘッダの更新やメール設定の「Pull Request pushes」など、github.comの通知メールに影響を及ぼす問題がいくつか修正されました。 投稿のメール通知は、GitHubブログでgithub.comで最初に登場しました。"
-    },
-    {
-      "id": "378d0e27840de8db",
-      "title": "Meet the UI designer for Raspberry Pi OS",
-      "url": "https://www.raspberrypi.com/news/meet-the-ui-designer-for-raspberry-pi-os/",
-      "summary": "Simon Long, the UI designer for Raspberry Pi OS, has been involved pretty much since the beginning. The post Meet the UI designer for Raspberry Pi OS appeared first on Raspberry Pi .",
-      "published_at": "2026-12-04T09:39:48+00:00",
-      "source": "Raspberry Pi News",
-      "source_id": "raspberry_pi_news",
-      "source_kind": "official",
-      "source_category": "other",
-      "genre": "small_devices",
-      "primary_category": "small_devices",
-      "topics": [
-        {
-          "id": "embedded_devices",
-          "score": 0.333
-        }
-      ],
-      "topic_ids": [
-        "embedded_devices"
-      ],
-      "topic_labels": [
-        "ESP32・小型デバイス"
-      ],
-      "topic_scores": {
-        "embedded_devices": 0.333
-      },
-      "matched_signals": [],
-      "positive_signals": [],
-      "matched_combinations": [],
-      "content_type": "news",
-      "item_type": "news",
-      "reading_depth": "standard",
-      "signals": {
-        "direct_interest": 1.45,
-        "related_interest": 0.0,
-        "freshness": 0.833,
-        "source_priority": 0.85
-      },
-      "recommendation_reason": "direct",
-      "interest_score": 1.45,
-      "score": 1.45,
-      "score_components": {
-        "topics": 1.45,
-        "signals": 0.0,
-        "combinations": 0.0
-      },
-      "rank_score": 3.18,
-      "matched_interests": [
-        "embedded_devices"
-      ],
-      "matched_labels": [
-        "ESP32・小型デバイス"
-      ],
-      "title_ja": "Raspberry Pi OS用のUIデザイナーに会う",
-      "summary_ja": "Raspberry Pi OSのUIデザイナーであるサイモン・ロングは、最初からかなり多くのことを関わっています。 投稿 Raspberry Pi OS 用の UI デザイナーが Raspberry Pi で初めて登場しました。"
     },
     {
       "id": "786285ab367764fa",
@@ -4956,7 +4841,7 @@
       "signals": {
         "direct_interest": 2.04,
         "related_interest": 0.0,
-        "freshness": 0.64,
+        "freshness": 0.639,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -4979,6 +4864,63 @@
       "image_url": "https://obsidian.md/images/banner.png",
       "title_ja": "Obsidian 1.14.3 デスクトップ(ほぼアクセス)",
       "summary_ja": "macOSにMarkdownファイル用のクイックルックプレビューを追加しました(最新のインストーラが必要です)。 .md、.base、.canvas 用の macOS と Windows のドキュメントアイコンを追加しました。 ベース:グループメニューをツールバーに追加して、グループ別にプロパティを選択します。 任意のビュータイプでグループを並べ替え、非表示、および追加するために使用します。 再設計されたエンプト"
+    },
+    {
+      "id": "378d0e27840de8db",
+      "title": "Meet the UI designer for Raspberry Pi OS",
+      "url": "https://www.raspberrypi.com/news/meet-the-ui-designer-for-raspberry-pi-os/",
+      "summary": "Simon Long, the UI designer for Raspberry Pi OS, has been involved pretty much since the beginning. The post Meet the UI designer for Raspberry Pi OS appeared first on Raspberry Pi .",
+      "published_at": "2026-12-04T09:39:48+00:00",
+      "source": "Raspberry Pi News",
+      "source_id": "raspberry_pi_news",
+      "source_kind": "official",
+      "source_category": "other",
+      "genre": "small_devices",
+      "primary_category": "small_devices",
+      "topics": [
+        {
+          "id": "embedded_devices",
+          "score": 0.333
+        }
+      ],
+      "topic_ids": [
+        "embedded_devices"
+      ],
+      "topic_labels": [
+        "ESP32・小型デバイス"
+      ],
+      "topic_scores": {
+        "embedded_devices": 0.333
+      },
+      "matched_signals": [],
+      "positive_signals": [],
+      "matched_combinations": [],
+      "content_type": "news",
+      "item_type": "news",
+      "reading_depth": "standard",
+      "signals": {
+        "direct_interest": 1.45,
+        "related_interest": 0.0,
+        "freshness": 0.83,
+        "source_priority": 0.85
+      },
+      "recommendation_reason": "direct",
+      "interest_score": 1.45,
+      "score": 1.45,
+      "score_components": {
+        "topics": 1.45,
+        "signals": 0.0,
+        "combinations": 0.0
+      },
+      "rank_score": 3.17,
+      "matched_interests": [
+        "embedded_devices"
+      ],
+      "matched_labels": [
+        "ESP32・小型デバイス"
+      ],
+      "title_ja": "Raspberry Pi OS用のUIデザイナーに会う",
+      "summary_ja": "Raspberry Pi OSのUIデザイナーであるサイモン・ロングは、最初からかなり多くのことを関わっています。 投稿 Raspberry Pi OS 用の UI デザイナーが Raspberry Pi で初めて登場しました。"
     },
     {
       "id": "2abeb41374d7f0e7",
@@ -5016,7 +4958,7 @@
       "signals": {
         "direct_interest": 1.0,
         "related_interest": 0.0,
-        "freshness": 0.984,
+        "freshness": 0.981,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -5027,7 +4969,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.16,
+      "rank_score": 3.15,
       "matched_interests": [
         "llm_ai_tools"
       ],
@@ -5074,7 +5016,7 @@
       "signals": {
         "direct_interest": 1.0,
         "related_interest": 0.0,
-        "freshness": 0.98,
+        "freshness": 0.977,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -5085,7 +5027,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.15,
+      "rank_score": 3.14,
       "matched_interests": [
         "llm_ai_tools"
       ],
@@ -5132,7 +5074,7 @@
       "signals": {
         "direct_interest": 1.05,
         "related_interest": 0.0,
-        "freshness": 0.977,
+        "freshness": 0.974,
         "source_priority": 0.75
       },
       "recommendation_reason": "direct",
@@ -5190,7 +5132,7 @@
       "signals": {
         "direct_interest": 1.0,
         "related_interest": 0.0,
-        "freshness": 0.976,
+        "freshness": 0.974,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -5248,7 +5190,7 @@
       "signals": {
         "direct_interest": 1.45,
         "related_interest": 0.0,
-        "freshness": 0.817,
+        "freshness": 0.815,
         "source_priority": 0.85
       },
       "recommendation_reason": "direct",
@@ -5259,7 +5201,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.14,
+      "rank_score": 3.13,
       "matched_interests": [
         "embedded_devices"
       ],
@@ -5268,6 +5210,64 @@
       ],
       "title_ja": "ラズベリーパイプレスから新品:Cでコードを学ぶ",
       "summary_ja": "第一主義からCでプログラムを学ぶためのガイド。 Raspberry Pi Press:C でコードを学ぶと Raspberry Pi で最初に登場しました。"
+    },
+    {
+      "id": "ee86eb41a3efcdc9",
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "url": "https://news.ycombinator.com/item?id=51039208",
+      "summary": "Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision. The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can buy the hardware by paying the ",
+      "published_at": "2026-12-24T15:58:39+00:00",
+      "source": "Hacker News via HNRSS",
+      "source_id": "hacker_news",
+      "source_kind": "community",
+      "source_category": "other",
+      "genre": "ai",
+      "primary_category": "ai",
+      "topics": [
+        {
+          "id": "ai_agents_automation",
+          "score": 0.25
+        }
+      ],
+      "topic_ids": [
+        "ai_agents_automation"
+      ],
+      "topic_labels": [
+        "AIエージェント・自動化"
+      ],
+      "topic_scores": {
+        "ai_agents_automation": 0.25
+      },
+      "matched_signals": [],
+      "positive_signals": [],
+      "matched_combinations": [],
+      "content_type": "news",
+      "item_type": "news",
+      "reading_depth": "standard",
+      "signals": {
+        "direct_interest": 1.01,
+        "related_interest": 0.0,
+        "freshness": 0.999,
+        "source_priority": 0.5
+      },
+      "recommendation_reason": "direct",
+      "interest_score": 1.01,
+      "score": 1.01,
+      "score_components": {
+        "topics": 1.01,
+        "signals": 0.0,
+        "combinations": 0.0
+      },
+      "rank_score": 3.11,
+      "matched_interests": [
+        "ai_agents_automation"
+      ],
+      "matched_labels": [
+        "AIエージェント・自動化"
+      ],
+      "image_url": "https://news.ycombinator.com/item?id=51039208",
+      "title_ja": "HNを尋ねる:Apple Studio M5 Ultra 256GB RAMを最高のAIサブスクリプションにリースしていますか?",
+      "summary_ja": "ここに私のGrug-brained質問を許しますが、私はこの最後の数日間に立ち往生してきましたので、私は誰かが愚かな支出の決定をすることから私に話したいと思います。 タイトルのセットアップは、$ 10,799.00 または、$ 224.16 に 36 ヶ月間リースすることができます。 リースの最後に、支払いでハードウェアを購入することができます"
     },
     {
       "id": "a5f8e0ba8517c555",
@@ -5305,7 +5305,7 @@
       "signals": {
         "direct_interest": 1.0,
         "related_interest": 0.0,
-        "freshness": 0.98,
+        "freshness": 0.977,
         "source_priority": 0.85
       },
       "recommendation_reason": "direct",
@@ -5316,7 +5316,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.12,
+      "rank_score": 3.11,
       "matched_interests": [
         "llm_ai_tools"
       ],
@@ -5363,7 +5363,7 @@
       "signals": {
         "direct_interest": 1.0,
         "related_interest": 0.0,
-        "freshness": 0.971,
+        "freshness": 0.969,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -5374,7 +5374,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.12,
+      "rank_score": 3.11,
       "matched_interests": [
         "llm_ai_tools"
       ],
@@ -5421,7 +5421,7 @@
       "signals": {
         "direct_interest": 1.0,
         "related_interest": 0.0,
-        "freshness": 0.971,
+        "freshness": 0.969,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -5432,7 +5432,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.12,
+      "rank_score": 3.11,
       "matched_interests": [
         "llm_ai_tools"
       ],
@@ -5479,7 +5479,7 @@
       "signals": {
         "direct_interest": 1.0,
         "related_interest": 0.0,
-        "freshness": 0.971,
+        "freshness": 0.969,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -5490,7 +5490,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.12,
+      "rank_score": 3.11,
       "matched_interests": [
         "llm_ai_tools"
       ],
@@ -5537,7 +5537,7 @@
       "signals": {
         "direct_interest": 1.0,
         "related_interest": 0.0,
-        "freshness": 0.971,
+        "freshness": 0.969,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -5548,7 +5548,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.12,
+      "rank_score": 3.11,
       "matched_interests": [
         "llm_ai_tools"
       ],
@@ -5595,7 +5595,7 @@
       "signals": {
         "direct_interest": 2.36,
         "related_interest": 0.0,
-        "freshness": 0.535,
+        "freshness": 0.532,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -5606,7 +5606,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.12,
+      "rank_score": 3.11,
       "matched_interests": [
         "apple_ecosystem"
       ],
@@ -5653,7 +5653,7 @@
       "signals": {
         "direct_interest": 1.25,
         "related_interest": 0.0,
-        "freshness": 0.871,
+        "freshness": 0.869,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -5664,7 +5664,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 3.11,
+      "rank_score": 3.1,
       "matched_interests": [
         "llm_ai_tools"
       ],
@@ -5673,7 +5673,7 @@
       ],
       "image_url": "https://openrouter.ai/blog/images/what-are-claude-skills.png",
       "title_ja": "クロードスキルとは?",
-      "summary_ja": "ほとんどのチームは、リリースノートの形式や請求システムが期待するフィールドなど、モデルが常に従うように望む指示を持っています。 システムプロンプトにそれらをすべて貼り付け、ユーザーが何かを他の人に尋ねる場合でも、すべてのリクエストにそれらのトークンの1つを送信します。 クロードスキルはそれを避けます。 スキルアップ"
+      "summary_ja": "ほとんどのチームは、リリースノート形式や請求システムが期待するフィールドなど、モデルを常にフォローしたいという指示を持っています。 それらをシステムプロンプトにすべて貼り付け、ユーザーが何かを他の人に尋ねる場合でも、すべてのリクエストにすべてのトークンを送信します。 クロードスキルはそれを避けます。 スキル"
     },
     {
       "id": "a297fe29cccdfc7c",
@@ -5711,7 +5711,7 @@
       "signals": {
         "direct_interest": 1.05,
         "related_interest": 0.0,
-        "freshness": 0.944,
+        "freshness": 0.941,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -5769,7 +5769,7 @@
       "signals": {
         "direct_interest": 1.45,
         "related_interest": 0.0,
-        "freshness": 0.801,
+        "freshness": 0.799,
         "source_priority": 0.85
       },
       "recommendation_reason": "direct",
@@ -5826,65 +5826,7 @@
       "signals": {
         "direct_interest": 1.0,
         "related_interest": 0.0,
-        "freshness": 0.949,
-        "source_priority": 1.0
-      },
-      "recommendation_reason": "direct",
-      "interest_score": 1.0,
-      "score": 1.0,
-      "score_components": {
-        "topics": 1.0,
-        "signals": 0.0,
-        "combinations": 0.0
-      },
-      "rank_score": 3.08,
-      "matched_interests": [
-        "llm_ai_tools"
-      ],
-      "matched_labels": [
-        "AIツール・サービス"
-      ],
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
-      "title_ja": "GPT-Live-1.2をフルデュープレックス動画で紹介",
-      "summary_ja": "GPT-Live-1.2 は、ChatGPT と OpenAI API にフルデュープレックスのビデオを提供します。 リアルタイムで聞き取り、反応しながら共有できるものを見ることができます。"
-    },
-    {
-      "id": "fc3ff1ca9cad9892",
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "published_at": "2026-12-18T00:00:00+00:00",
-      "source": "OpenAI News",
-      "source_id": "openai_news",
-      "source_kind": "official",
-      "source_category": "ai",
-      "genre": "ai",
-      "primary_category": "ai",
-      "topics": [
-        {
-          "id": "llm_ai_tools",
-          "score": 0.333
-        }
-      ],
-      "topic_ids": [
-        "llm_ai_tools"
-      ],
-      "topic_labels": [
-        "AIツール・サービス"
-      ],
-      "topic_scores": {
-        "llm_ai_tools": 0.333
-      },
-      "matched_signals": [],
-      "positive_signals": [],
-      "matched_combinations": [],
-      "content_type": "news",
-      "item_type": "news",
-      "reading_depth": "standard",
-      "signals": {
-        "direct_interest": 1.0,
-        "related_interest": 0.0,
-        "freshness": 0.946,
+        "freshness": 0.947,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -5902,9 +5844,9 @@
       "matched_labels": [
         "AIツール・サービス"
       ],
-      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
-      "title_ja": "あなたの手段を超えた市場",
-      "summary_ja": "マーケティングのためにChatGPTを使用して、新規マーケティングプラグインを使用して、顧客調査をキャンペーン概要、オンブランドメール、広告、ビデオに変換します。"
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+      "title_ja": "GPT-Live-1.2をフルデュープレックス動画で紹介",
+      "summary_ja": "GPT-Live-1.2 は、ChatGPT と OpenAI API にフルデュープレックスのビデオを提供します。 リアルタイムで聞き取り、反応しながら共有できるものを見ることができます。"
     },
     {
       "id": "716b6d7d699d8688",
@@ -5942,7 +5884,7 @@
       "signals": {
         "direct_interest": 1.35,
         "related_interest": 0.0,
-        "freshness": 0.821,
+        "freshness": 0.819,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -5963,6 +5905,64 @@
       "image_url": "https://openrouter.ai/blog/images/rag-vs-mcp.png",
       "title_ja": "RAG対MCP:あなたのエージェントが使用するべき1つは?",
       "summary_ja": "エージェントを企業データに接続すると、RAG はマッチングテキストをプロンプト上に引き込み、MCP はモデルコールツールを呼び出して、要求に応じてレコードを取得します。 ベクトルRAG、ハイブリッドRAG、および2つのMCPツールを備えたエージェントが同じ製品カタログと40の質問を2つのモデルで提供し、各アプローチがどこに勝つかを確認します。"
+    },
+    {
+      "id": "fc3ff1ca9cad9892",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "source": "OpenAI News",
+      "source_id": "openai_news",
+      "source_kind": "official",
+      "source_category": "ai",
+      "genre": "ai",
+      "primary_category": "ai",
+      "topics": [
+        {
+          "id": "llm_ai_tools",
+          "score": 0.333
+        }
+      ],
+      "topic_ids": [
+        "llm_ai_tools"
+      ],
+      "topic_labels": [
+        "AIツール・サービス"
+      ],
+      "topic_scores": {
+        "llm_ai_tools": 0.333
+      },
+      "matched_signals": [],
+      "positive_signals": [],
+      "matched_combinations": [],
+      "content_type": "news",
+      "item_type": "news",
+      "reading_depth": "standard",
+      "signals": {
+        "direct_interest": 1.0,
+        "related_interest": 0.0,
+        "freshness": 0.944,
+        "source_priority": 1.0
+      },
+      "recommendation_reason": "direct",
+      "interest_score": 1.0,
+      "score": 1.0,
+      "score_components": {
+        "topics": 1.0,
+        "signals": 0.0,
+        "combinations": 0.0
+      },
+      "rank_score": 3.06,
+      "matched_interests": [
+        "llm_ai_tools"
+      ],
+      "matched_labels": [
+        "AIツール・サービス"
+      ],
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
+      "title_ja": "あなたの手段を超えた市場",
+      "summary_ja": "マーケティングのためにChatGPTを使用して、新規マーケティングプラグインを使用して、顧客調査をキャンペーン概要、オンブランドメール、広告、ビデオに変換します。"
     },
     {
       "id": "605740301979ac34",
@@ -6000,7 +6000,7 @@
       "signals": {
         "direct_interest": 1.0,
         "related_interest": 0.0,
-        "freshness": 0.944,
+        "freshness": 0.941,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -6058,7 +6058,7 @@
       "signals": {
         "direct_interest": 1.0,
         "related_interest": 0.0,
-        "freshness": 0.935,
+        "freshness": 0.933,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -6116,7 +6116,7 @@
       "signals": {
         "direct_interest": 1.01,
         "related_interest": 0.0,
-        "freshness": 0.923,
+        "freshness": 0.921,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -6173,7 +6173,7 @@
       "signals": {
         "direct_interest": 1.45,
         "related_interest": 0.0,
-        "freshness": 0.775,
+        "freshness": 0.772,
         "source_priority": 0.85
       },
       "recommendation_reason": "direct",
@@ -6237,7 +6237,7 @@
       "signals": {
         "direct_interest": 2.04,
         "related_interest": 0.0,
-        "freshness": 0.581,
+        "freshness": 0.58,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -6259,6 +6259,63 @@
       ],
       "title_ja": "肥満症 1.14.2 モバイル(早期アクセス)",
       "summary_ja": "Obsidian デスクトップ 1.14.2 まで、すべての新機能とバグ修正が含まれています。 新しいiOS 27: 新しい追加の大きなクイックキャプチャとノートウィジェットの表示のサポートを追加しました。 iOSの改善:クイックキャプチャのカラースキームは、アクティブなボルトの色スキームにマッチします。 もはや壊れていないベース:CSVファイルとしてビューをエクスポートする問題を修正しました。 固定th"
+    },
+    {
+      "id": "bbaeea4e0699f31f",
+      "title": "Rust 1.101.0",
+      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+      "summary": "Article URL: https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/ Comments URL: https://news.ycombinator.com/item?id=51037898 Points: 132 # Comments: 17",
+      "published_at": "2026-12-24T14:10:34+00:00",
+      "source": "Hacker News via HNRSS",
+      "source_id": "hacker_news",
+      "source_kind": "community",
+      "source_category": "other",
+      "genre": "software",
+      "primary_category": "software",
+      "topics": [
+        {
+          "id": "programming",
+          "score": 0.333
+        }
+      ],
+      "topic_ids": [
+        "programming"
+      ],
+      "topic_labels": [
+        "プログラミング・言語"
+      ],
+      "topic_scores": {
+        "programming": 0.333
+      },
+      "matched_signals": [],
+      "positive_signals": [],
+      "matched_combinations": [],
+      "content_type": "news",
+      "item_type": "news",
+      "reading_depth": "standard",
+      "signals": {
+        "direct_interest": 0.9,
+        "related_interest": 0.0,
+        "freshness": 0.999,
+        "source_priority": 0.5
+      },
+      "recommendation_reason": "direct",
+      "interest_score": 0.9,
+      "score": 0.9,
+      "score_components": {
+        "topics": 0.9,
+        "signals": 0.0,
+        "combinations": 0.0
+      },
+      "rank_score": 3.0,
+      "matched_interests": [
+        "programming"
+      ],
+      "matched_labels": [
+        "プログラミング・言語"
+      ],
+      "title_ja": "錆 1.101.0",
+      "summary_ja": "記事のURL: https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/ コメントのURL: https://news.ycombinator.com/item?id=51037898 ポイント: 132 #コメント: 17"
     },
     {
       "id": "a0917cc3fcb835f1",
@@ -6296,7 +6353,7 @@
       "signals": {
         "direct_interest": 1.0,
         "related_interest": 0.0,
-        "freshness": 0.927,
+        "freshness": 0.925,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -6353,7 +6410,7 @@
       "signals": {
         "direct_interest": 0.9,
         "related_interest": 0.0,
-        "freshness": 0.962,
+        "freshness": 0.96,
         "source_priority": 0.85
       },
       "recommendation_reason": "direct",
@@ -6364,7 +6421,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.98,
+      "rank_score": 2.97,
       "matched_interests": [
         "ai_coding"
       ],
@@ -6410,7 +6467,7 @@
       "signals": {
         "direct_interest": 0.79,
         "related_interest": 0.0,
-        "freshness": 0.994,
+        "freshness": 0.992,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -6421,7 +6478,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.97,
+      "rank_score": 2.96,
       "matched_interests": [
         "github_devops"
       ],
@@ -6467,7 +6524,7 @@
       "signals": {
         "direct_interest": 0.79,
         "related_interest": 0.0,
-        "freshness": 0.994,
+        "freshness": 0.991,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -6478,7 +6535,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.96,
+      "rank_score": 2.95,
       "matched_interests": [
         "apple_ecosystem"
       ],
@@ -6487,6 +6544,63 @@
       ],
       "title_ja": "Age assurance frameworks and updates",
       "summary_ja": "Age assurance laws and related requirements continue to evolve across regions. Follow the latest developments and find new resources we’re adding to help you plan for the obligations that apply to your apps and games."
+    },
+    {
+      "id": "f6a6ee1e281f1227",
+      "title": "High frequency: Inside the ever-evolving world of *Wuthering Waves*",
+      "url": "https://developer.apple.com/news/high-frequency-inside-the-ever-evolving-world-of-wuthering-waves",
+      "summary": "With combat that’s a symphony of perfectly timed dodges, parries, and lightning-quick character swaps, *Wuthering Waves* is a game fine-tuned for speed.",
+      "published_at": "2026-12-23T00:45:00+00:00",
+      "source": "Apple Developer News (JP)",
+      "source_id": "apple_developer_jp",
+      "source_kind": "official",
+      "source_category": "ios_apple",
+      "genre": "ios_apple",
+      "primary_category": "ios_apple",
+      "topics": [
+        {
+          "id": "apple_ecosystem",
+          "score": 0.25
+        }
+      ],
+      "topic_ids": [
+        "apple_ecosystem"
+      ],
+      "topic_labels": [
+        "Apple・iPhone・Watch"
+      ],
+      "topic_scores": {
+        "apple_ecosystem": 0.25
+      },
+      "matched_signals": [],
+      "positive_signals": [],
+      "matched_combinations": [],
+      "content_type": "news",
+      "item_type": "news",
+      "reading_depth": "standard",
+      "signals": {
+        "direct_interest": 0.79,
+        "related_interest": 0.0,
+        "freshness": 0.986,
+        "source_priority": 0.9
+      },
+      "recommendation_reason": "direct",
+      "interest_score": 0.79,
+      "score": 0.79,
+      "score_components": {
+        "topics": 0.79,
+        "signals": 0.0,
+        "combinations": 0.0
+      },
+      "rank_score": 2.94,
+      "matched_interests": [
+        "apple_ecosystem"
+      ],
+      "matched_labels": [
+        "Apple・iPhone・Watch"
+      ],
+      "title_ja": "High frequency: Inside the ever-evolving world of *Wuthering Waves*",
+      "summary_ja": "With combat that’s a symphony of perfectly timed dodges, parries, and lightning-quick character swaps, *Wuthering Waves* is a game fine-tuned for speed."
     },
     {
       "id": "3309c96adf441c6e",
@@ -6524,7 +6638,7 @@
       "signals": {
         "direct_interest": 0.79,
         "related_interest": 0.0,
-        "freshness": 0.986,
+        "freshness": 0.983,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -6535,7 +6649,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.95,
+      "rank_score": 2.94,
       "matched_interests": [
         "github_devops"
       ],
@@ -6581,65 +6695,8 @@
       "signals": {
         "direct_interest": 0.79,
         "related_interest": 0.0,
-        "freshness": 0.986,
+        "freshness": 0.983,
         "source_priority": 0.95
-      },
-      "recommendation_reason": "direct",
-      "interest_score": 0.79,
-      "score": 0.79,
-      "score_components": {
-        "topics": 0.79,
-        "signals": 0.0,
-        "combinations": 0.0
-      },
-      "rank_score": 2.95,
-      "matched_interests": [
-        "github_devops"
-      ],
-      "matched_labels": [
-        "GitHub・Actions"
-      ],
-      "title_ja": "パブリックモニタリングは、一般的なパターンのアラートを追加します",
-      "summary_ja": "企業の「公開監視」ビューでは、プライベートキーやデータベース接続文字列など、特定のプロバイダに縛られない秘密のアラートを見ることができます。 公開監視では、ジェネリックパターンのアラートがGitHubブログで最初に現れます。"
-    },
-    {
-      "id": "f6a6ee1e281f1227",
-      "title": "High frequency: Inside the ever-evolving world of *Wuthering Waves*",
-      "url": "https://developer.apple.com/news/high-frequency-inside-the-ever-evolving-world-of-wuthering-waves",
-      "summary": "With combat that’s a symphony of perfectly timed dodges, parries, and lightning-quick character swaps, *Wuthering Waves* is a game fine-tuned for speed.",
-      "published_at": "2026-12-23T00:45:00+00:00",
-      "source": "Apple Developer News (JP)",
-      "source_id": "apple_developer_jp",
-      "source_kind": "official",
-      "source_category": "ios_apple",
-      "genre": "ios_apple",
-      "primary_category": "ios_apple",
-      "topics": [
-        {
-          "id": "apple_ecosystem",
-          "score": 0.25
-        }
-      ],
-      "topic_ids": [
-        "apple_ecosystem"
-      ],
-      "topic_labels": [
-        "Apple・iPhone・Watch"
-      ],
-      "topic_scores": {
-        "apple_ecosystem": 0.25
-      },
-      "matched_signals": [],
-      "positive_signals": [],
-      "matched_combinations": [],
-      "content_type": "news",
-      "item_type": "news",
-      "reading_depth": "standard",
-      "signals": {
-        "direct_interest": 0.79,
-        "related_interest": 0.0,
-        "freshness": 0.988,
-        "source_priority": 0.9
       },
       "recommendation_reason": "direct",
       "interest_score": 0.79,
@@ -6651,13 +6708,13 @@
       },
       "rank_score": 2.94,
       "matched_interests": [
-        "apple_ecosystem"
+        "github_devops"
       ],
       "matched_labels": [
-        "Apple・iPhone・Watch"
+        "GitHub・Actions"
       ],
-      "title_ja": "High frequency: Inside the ever-evolving world of *Wuthering Waves*",
-      "summary_ja": "With combat that’s a symphony of perfectly timed dodges, parries, and lightning-quick character swaps, *Wuthering Waves* is a game fine-tuned for speed."
+      "title_ja": "パブリックモニタリングは、一般的なパターンのアラートを追加します",
+      "summary_ja": "企業の「公開監視」ビューでは、プライベートキーやデータベース接続文字列など、特定のプロバイダに縛られない秘密のアラートを見ることができます。 公開監視では、ジェネリックパターンのアラートがGitHubブログで最初に現れます。"
     },
     {
       "id": "558019cdabd16d09",
@@ -6695,7 +6752,7 @@
       "signals": {
         "direct_interest": 0.79,
         "related_interest": 0.0,
-        "freshness": 0.978,
+        "freshness": 0.975,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -6706,7 +6763,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.93,
+      "rank_score": 2.92,
       "matched_interests": [
         "github_devops"
       ],
@@ -6715,120 +6772,6 @@
       ],
       "title_ja": "デフォルトでタイムラインプレビューを発行し、発行状況を草案化",
       "summary_ja": "集中した問題タイムラインの公開プレビューは、すべてのプランでgithub.comでデフォルトで有効になり、今後毎週すべてのユーザーに変化が変化します。 より多くのコメントとキーアップダを読み込む... デフォルトで問題タイムラインのプレビューを投稿し、問題状況を草案化して、GitHubブログで最初に現れました。"
-    },
-    {
-      "id": "46e923a37512a158",
-      "title": "Code scanning webhook for completed SARIF uploads",
-      "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
-      "summary": "You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it… The post Code scanning webhook for completed SARIF uploads appeared first on The GitHub Blog .",
-      "published_at": "2026-12-21T08:46:08+00:00",
-      "source": "GitHub Changelog",
-      "source_id": "github_changelog",
-      "source_kind": "official",
-      "source_category": "software",
-      "genre": "software",
-      "primary_category": "software",
-      "topics": [
-        {
-          "id": "github_devops",
-          "score": 0.25
-        }
-      ],
-      "topic_ids": [
-        "github_devops"
-      ],
-      "topic_labels": [
-        "GitHub・Actions"
-      ],
-      "topic_scores": {
-        "github_devops": 0.25
-      },
-      "matched_signals": [],
-      "positive_signals": [],
-      "matched_combinations": [],
-      "content_type": "release",
-      "item_type": "release",
-      "reading_depth": "standard",
-      "signals": {
-        "direct_interest": 0.79,
-        "related_interest": 0.0,
-        "freshness": 0.974,
-        "source_priority": 0.95
-      },
-      "recommendation_reason": "direct",
-      "interest_score": 0.79,
-      "score": 0.79,
-      "score_components": {
-        "topics": 0.79,
-        "signals": 0.0,
-        "combinations": 0.0
-      },
-      "rank_score": 2.92,
-      "matched_interests": [
-        "github_devops"
-      ],
-      "matched_labels": [
-        "GitHub・Actions"
-      ],
-      "title_ja": "SARIF のアップロードを完了するためのコードスキャン webhook",
-      "summary_ja": "GitHub コードのスキャンが API をポーリングせずに SARIF のアップロード処理が完了したら、お知らせします。 code scanning analysis webhook は、処理終了時に完了したイベントを送信します。 投稿 コード スキャン webhook 完了しました SARIF アップロードは、最初に登場しました GitHub ブログ ."
-    },
-    {
-      "id": "b4330c925e485ce4",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "published_at": "2026-12-15T08:00:00+00:00",
-      "source": "OpenAI News",
-      "source_id": "openai_news",
-      "source_kind": "official",
-      "source_category": "ai",
-      "genre": "ai",
-      "primary_category": "ai",
-      "topics": [
-        {
-          "id": "ai_coding",
-          "score": 0.25
-        }
-      ],
-      "topic_ids": [
-        "ai_coding"
-      ],
-      "topic_labels": [
-        "AI開発・コーディング"
-      ],
-      "topic_scores": {
-        "ai_coding": 0.25
-      },
-      "matched_signals": [],
-      "positive_signals": [],
-      "matched_combinations": [],
-      "content_type": "news",
-      "item_type": "news",
-      "reading_depth": "standard",
-      "signals": {
-        "direct_interest": 0.9,
-        "related_interest": 0.0,
-        "freshness": 0.924,
-        "source_priority": 1.0
-      },
-      "recommendation_reason": "direct",
-      "interest_score": 0.9,
-      "score": 0.9,
-      "score_components": {
-        "topics": 0.9,
-        "signals": 0.0,
-        "combinations": 0.0
-      },
-      "rank_score": 2.92,
-      "matched_interests": [
-        "ai_coding"
-      ],
-      "matched_labels": [
-        "AI開発・コーディング"
-      ],
-      "title_ja": "MeeshoがAIが低リスクのプルリクエストをクリアできるようにする方法",
-      "summary_ja": "GPT-6.1 Sol と Codex SDK で構築された Meesho のコードレビューシステムは、実証済みのバグをチェックし、よりリスクの高い変更をヒューマンレビューにフラグ付けします。"
     },
     {
       "id": "412aafcbe50a501b",
@@ -6866,7 +6809,7 @@
       "signals": {
         "direct_interest": 1.05,
         "related_interest": 0.0,
-        "freshness": 0.887,
+        "freshness": 0.885,
         "source_priority": 0.75
       },
       "recommendation_reason": "direct",
@@ -6923,7 +6866,7 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.996,
+        "freshness": 0.994,
         "source_priority": 0.85
       },
       "recommendation_reason": "direct",
@@ -6943,6 +6886,120 @@
       ],
       "title_ja": "データセット編集(データセットデー23)",
       "summary_ja": "Datasette Edit(Datasette Advent Day 23) Datasette Edit(edit.datasette.io )は、SQLiteデータベースファイルの作成、変更、および清掃に役立つように設計されたDatasetteを使用する新しい方法を提供します。 Datasette Edit は、WebAssembly と Pyodide を使用してブラウザーの Datasette Lite から進化しましたが、新しい sup の目標"
+    },
+    {
+      "id": "46e923a37512a158",
+      "title": "Code scanning webhook for completed SARIF uploads",
+      "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
+      "summary": "You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it… The post Code scanning webhook for completed SARIF uploads appeared first on The GitHub Blog .",
+      "published_at": "2026-12-21T08:46:08+00:00",
+      "source": "GitHub Changelog",
+      "source_id": "github_changelog",
+      "source_kind": "official",
+      "source_category": "software",
+      "genre": "software",
+      "primary_category": "software",
+      "topics": [
+        {
+          "id": "github_devops",
+          "score": 0.25
+        }
+      ],
+      "topic_ids": [
+        "github_devops"
+      ],
+      "topic_labels": [
+        "GitHub・Actions"
+      ],
+      "topic_scores": {
+        "github_devops": 0.25
+      },
+      "matched_signals": [],
+      "positive_signals": [],
+      "matched_combinations": [],
+      "content_type": "release",
+      "item_type": "release",
+      "reading_depth": "standard",
+      "signals": {
+        "direct_interest": 0.79,
+        "related_interest": 0.0,
+        "freshness": 0.972,
+        "source_priority": 0.95
+      },
+      "recommendation_reason": "direct",
+      "interest_score": 0.79,
+      "score": 0.79,
+      "score_components": {
+        "topics": 0.79,
+        "signals": 0.0,
+        "combinations": 0.0
+      },
+      "rank_score": 2.91,
+      "matched_interests": [
+        "github_devops"
+      ],
+      "matched_labels": [
+        "GitHub・Actions"
+      ],
+      "title_ja": "SARIF のアップロードを完了するためのコードスキャン webhook",
+      "summary_ja": "GitHub コードのスキャンが API をポーリングせずに SARIF のアップロード処理が完了したら、お知らせします。 code scanning analysis webhook は、処理終了時に完了したイベントを送信します。 投稿 コード スキャン webhook 完了しました SARIF アップロードは、最初に登場しました GitHub ブログ ."
+    },
+    {
+      "id": "b4330c925e485ce4",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "published_at": "2026-12-15T08:00:00+00:00",
+      "source": "OpenAI News",
+      "source_id": "openai_news",
+      "source_kind": "official",
+      "source_category": "ai",
+      "genre": "ai",
+      "primary_category": "ai",
+      "topics": [
+        {
+          "id": "ai_coding",
+          "score": 0.25
+        }
+      ],
+      "topic_ids": [
+        "ai_coding"
+      ],
+      "topic_labels": [
+        "AI開発・コーディング"
+      ],
+      "topic_scores": {
+        "ai_coding": 0.25
+      },
+      "matched_signals": [],
+      "positive_signals": [],
+      "matched_combinations": [],
+      "content_type": "news",
+      "item_type": "news",
+      "reading_depth": "standard",
+      "signals": {
+        "direct_interest": 0.9,
+        "related_interest": 0.0,
+        "freshness": 0.922,
+        "source_priority": 1.0
+      },
+      "recommendation_reason": "direct",
+      "interest_score": 0.9,
+      "score": 0.9,
+      "score_components": {
+        "topics": 0.9,
+        "signals": 0.0,
+        "combinations": 0.0
+      },
+      "rank_score": 2.91,
+      "matched_interests": [
+        "ai_coding"
+      ],
+      "matched_labels": [
+        "AI開発・コーディング"
+      ],
+      "title_ja": "MeeshoがAIが低リスクのプルリクエストをクリアできるようにする方法",
+      "summary_ja": "GPT-6.1 Sol と Codex SDK で構築された Meesho のコードレビューシステムは、実証済みのバグをチェックし、よりリスクの高い変更をヒューマンレビューにフラグ付けします。"
     },
     {
       "id": "08e27007147c3e1a",
@@ -6980,7 +7037,7 @@
       "signals": {
         "direct_interest": 0.79,
         "related_interest": 0.0,
-        "freshness": 0.985,
+        "freshness": 0.983,
         "source_priority": 0.75
       },
       "recommendation_reason": "direct",
@@ -6991,7 +7048,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.91,
+      "rank_score": 2.9,
       "matched_interests": [
         "github_devops"
       ],
@@ -7037,7 +7094,7 @@
       "signals": {
         "direct_interest": 1.05,
         "related_interest": 0.0,
-        "freshness": 0.88,
+        "freshness": 0.878,
         "source_priority": 0.75
       },
       "recommendation_reason": "direct",
@@ -7059,11 +7116,11 @@
       "summary_ja": "11月には、GitHubサービスでパフォーマンスを劣化させる5つのインシデントを経験しました。 GitHubの可用性レポート: 11月2026は、GitHubブログで最初に登場しました。"
     },
     {
-      "id": "2e5b70140ddb0d6b",
-      "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
-      "url": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
-      "summary": "Article URL: https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c Comments URL: https://news.ycombinator.com/item?id=51034329 Points: 0 # Comments: 0",
-      "published_at": "2026-12-24T07:01:01+00:00",
+      "id": "bc60ef932fd4ec11",
+      "title": "Show HN: BUSE – Block Devices in Userspace",
+      "url": "https://github.com/guilt/buse",
+      "summary": "Article URL: https://github.com/guilt/buse Comments URL: https://news.ycombinator.com/item?id=51037202 Points: 43 # Comments: 21",
+      "published_at": "2026-12-24T13:12:45+00:00",
       "source": "Hacker News via HNRSS",
       "source_id": "hacker_news",
       "source_kind": "community",
@@ -7094,7 +7151,7 @@
       "signals": {
         "direct_interest": 0.79,
         "related_interest": 0.0,
-        "freshness": 0.999,
+        "freshness": 0.998,
         "source_priority": 0.5
       },
       "recommendation_reason": "direct",
@@ -7112,8 +7169,8 @@
       "matched_labels": [
         "GitHub・Actions"
       ],
-      "title_ja": "OneText(YC W23)は、エンジニアリング・リーダー(リモートまたはSFベイエリア)を雇っています。",
-      "summary_ja": "記事のURL: https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c 注釈 URL: https://news.ycombinator.com/item?id=51034329 ポイント: 0 # コメント: 0"
+      "title_ja": "HNを表示する: BUSE - ユーザースペースのデバイスをブロック",
+      "summary_ja": "記事のURL: https://github.com/guilt/buse コメントのURL: https://news.ycombinator.com/item?id=51037202 ポイント: 43 #コメント: 21"
     },
     {
       "id": "01cbcd322797d109",
@@ -7151,7 +7208,7 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.988,
+        "freshness": 0.985,
         "source_priority": 0.85
       },
       "recommendation_reason": "direct",
@@ -7171,6 +7228,63 @@
       ],
       "title_ja": "datasette-export-database 0.3a3",
       "summary_ja": "リリース:datasette-export-database 0.3a3 悪意のあるファイル名でデータベースをエクスポートすると、コードの実行をトリガーできるバグを修正しました。 #8 このプラグインを別のプロジェクトに統合しながら、Claude Opus 5.6 によって Spotted."
+    },
+    {
+      "id": "2e5b70140ddb0d6b",
+      "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
+      "url": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
+      "summary": "Article URL: https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c Comments URL: https://news.ycombinator.com/item?id=51034329 Points: 0 # Comments: 0",
+      "published_at": "2026-12-24T07:01:01+00:00",
+      "source": "Hacker News via HNRSS",
+      "source_id": "hacker_news",
+      "source_kind": "community",
+      "source_category": "other",
+      "genre": "software",
+      "primary_category": "software",
+      "topics": [
+        {
+          "id": "github_devops",
+          "score": 0.25
+        }
+      ],
+      "topic_ids": [
+        "github_devops"
+      ],
+      "topic_labels": [
+        "GitHub・Actions"
+      ],
+      "topic_scores": {
+        "github_devops": 0.25
+      },
+      "matched_signals": [],
+      "positive_signals": [],
+      "matched_combinations": [],
+      "content_type": "news",
+      "item_type": "news",
+      "reading_depth": "standard",
+      "signals": {
+        "direct_interest": 0.79,
+        "related_interest": 0.0,
+        "freshness": 0.996,
+        "source_priority": 0.5
+      },
+      "recommendation_reason": "direct",
+      "interest_score": 0.79,
+      "score": 0.79,
+      "score_components": {
+        "topics": 0.79,
+        "signals": 0.0,
+        "combinations": 0.0
+      },
+      "rank_score": 2.88,
+      "matched_interests": [
+        "github_devops"
+      ],
+      "matched_labels": [
+        "GitHub・Actions"
+      ],
+      "title_ja": "OneText(YC W23)は、エンジニアリング・リーダー(リモートまたはSFベイエリア)を雇っています。",
+      "summary_ja": "記事のURL: https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c 注釈 URL: https://news.ycombinator.com/item?id=51034329 ポイント: 0 # コメント: 0"
     },
     {
       "id": "5b2a3279b1f7c5da",
@@ -7208,7 +7322,7 @@
       "signals": {
         "direct_interest": 0.79,
         "related_interest": 0.0,
-        "freshness": 0.977,
+        "freshness": 0.975,
         "source_priority": 0.75
       },
       "recommendation_reason": "direct",
@@ -7219,7 +7333,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.89,
+      "rank_score": 2.88,
       "matched_interests": [
         "github_devops"
       ],
@@ -7265,65 +7379,8 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.973,
+        "freshness": 0.971,
         "source_priority": 1.0
-      },
-      "recommendation_reason": "direct",
-      "interest_score": 0.75,
-      "score": 0.75,
-      "score_components": {
-        "topics": 0.75,
-        "signals": 0.0,
-        "combinations": 0.0
-      },
-      "rank_score": 2.89,
-      "matched_interests": [
-        "llm_ai_tools"
-      ],
-      "matched_labels": [
-        "AIツール・サービス"
-      ],
-      "title_ja": "次世代のゲーム開発",
-      "summary_ja": "OpenAIはGPT-Adaを使用して2週間で2つのゲームを構築しました。 フィルムメーカーとCRITTERZを合わせ、Biteサイズタウンをゼロから構築しました。"
-    },
-    {
-      "id": "8622d28f4b0821c9",
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
-      "published_at": "2026-12-21T16:00:00+00:00",
-      "source": "Google AI Blog",
-      "source_id": "google_ai_blog",
-      "source_kind": "official",
-      "source_category": "ai",
-      "genre": "ai",
-      "primary_category": "ai",
-      "topics": [
-        {
-          "id": "llm_ai_tools",
-          "score": 0.25
-        }
-      ],
-      "topic_ids": [
-        "llm_ai_tools"
-      ],
-      "topic_labels": [
-        "AIツール・サービス"
-      ],
-      "topic_scores": {
-        "llm_ai_tools": 0.25
-      },
-      "matched_signals": [],
-      "positive_signals": [],
-      "matched_combinations": [],
-      "content_type": "news",
-      "item_type": "news",
-      "reading_depth": "standard",
-      "signals": {
-        "direct_interest": 0.75,
-        "related_interest": 0.0,
-        "freshness": 0.977,
-        "source_priority": 0.9
       },
       "recommendation_reason": "direct",
       "interest_score": 0.75,
@@ -7340,8 +7397,8 @@
       "matched_labels": [
         "AIツール・サービス"
       ],
-      "title_ja": "2026年の最も役に立つヒントとプロンプトの70",
-      "summary_ja": "2026年のラウンドアップバナーサイクリング「Tips for」を9つのトピックにまとめました。"
+      "title_ja": "次世代のゲーム開発",
+      "summary_ja": "OpenAIはGPT-Adaを使用して2週間で2つのゲームを構築しました。 フィルムメーカーとCRITTERZを合わせ、Biteサイズタウンをゼロから構築しました。"
     },
     {
       "id": "04b6909fdfcc5249",
@@ -7379,7 +7436,7 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.971,
+        "freshness": 0.969,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -7399,6 +7456,63 @@
       ],
       "title_ja": "デイブレイクにおけるGPT‐6.2サイバーとサイバークリティカルモデルの紹介",
       "summary_ja": "GPT-6.2 Cyber、OpenAIの脆弱性研究とバイナリリバースエンジニアリングの最新のサイバーセキュリティモデル、デイブレイクレッドによる早期アクセス。"
+    },
+    {
+      "id": "8622d28f4b0821c9",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+      "published_at": "2026-12-21T16:00:00+00:00",
+      "source": "Google AI Blog",
+      "source_id": "google_ai_blog",
+      "source_kind": "official",
+      "source_category": "ai",
+      "genre": "ai",
+      "primary_category": "ai",
+      "topics": [
+        {
+          "id": "llm_ai_tools",
+          "score": 0.25
+        }
+      ],
+      "topic_ids": [
+        "llm_ai_tools"
+      ],
+      "topic_labels": [
+        "AIツール・サービス"
+      ],
+      "topic_scores": {
+        "llm_ai_tools": 0.25
+      },
+      "matched_signals": [],
+      "positive_signals": [],
+      "matched_combinations": [],
+      "content_type": "news",
+      "item_type": "news",
+      "reading_depth": "standard",
+      "signals": {
+        "direct_interest": 0.75,
+        "related_interest": 0.0,
+        "freshness": 0.974,
+        "source_priority": 0.9
+      },
+      "recommendation_reason": "direct",
+      "interest_score": 0.75,
+      "score": 0.75,
+      "score_components": {
+        "topics": 0.75,
+        "signals": 0.0,
+        "combinations": 0.0
+      },
+      "rank_score": 2.87,
+      "matched_interests": [
+        "llm_ai_tools"
+      ],
+      "matched_labels": [
+        "AIツール・サービス"
+      ],
+      "title_ja": "2026年の最も役に立つヒントとプロンプトの70",
+      "summary_ja": "2026年のラウンドアップバナーサイクリング「Tips for」を9つのトピックにまとめました。"
     },
     {
       "id": "549c4d49682f43d4",
@@ -7436,7 +7550,7 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.971,
+        "freshness": 0.969,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -7493,7 +7607,7 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.971,
+        "freshness": 0.969,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -7557,7 +7671,7 @@
       "signals": {
         "direct_interest": 1.8,
         "related_interest": 0.0,
-        "freshness": 0.596,
+        "freshness": 0.593,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -7579,63 +7693,6 @@
       ],
       "title_ja": "週報214回目（2026年11月6日）",
       "summary_ja": "こんにちは。自キ温泉ガイドのサリチル酸です。 今週は特に何も無かった…と思いきや色々ありました。 主に発注していた物が到着しはじめ、イベントにも参加しました。"
-    },
-    {
-      "id": "31c3a7cd1466df2b",
-      "title": "A sonnet for another machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-      "summary": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/ Comments URL: https://news.ycombinator.com/item?id=51032133 Points: 384 # Comments: 380",
-      "published_at": "2026-12-24T02:13:48+00:00",
-      "source": "Hacker News via HNRSS",
-      "source_id": "hacker_news",
-      "source_kind": "community",
-      "source_category": "other",
-      "genre": "ai",
-      "primary_category": "ai",
-      "topics": [
-        {
-          "id": "llm_ai_tools",
-          "score": 0.25
-        }
-      ],
-      "topic_ids": [
-        "llm_ai_tools"
-      ],
-      "topic_labels": [
-        "AIツール・サービス"
-      ],
-      "topic_scores": {
-        "llm_ai_tools": 0.25
-      },
-      "matched_signals": [],
-      "positive_signals": [],
-      "matched_combinations": [],
-      "content_type": "news",
-      "item_type": "news",
-      "reading_depth": "standard",
-      "signals": {
-        "direct_interest": 0.75,
-        "related_interest": 0.0,
-        "freshness": 0.997,
-        "source_priority": 0.5
-      },
-      "recommendation_reason": "direct",
-      "interest_score": 0.75,
-      "score": 0.75,
-      "score_components": {
-        "topics": 0.75,
-        "signals": 0.0,
-        "combinations": 0.0
-      },
-      "rank_score": 2.84,
-      "matched_interests": [
-        "llm_ai_tools"
-      ],
-      "matched_labels": [
-        "AIツール・サービス"
-      ],
-      "title_ja": "別の機械のためのsonnet",
-      "summary_ja": "記事のURL: https://openai.com/index/surprising-agent-behavior-in-eim1/ コメントのURL: https://news.ycombinator.com/item?id=51032133 ポイント: 384 # コメント: 380"
     },
     {
       "id": "9ce0db55ed28209e",
@@ -7673,7 +7730,7 @@
       "signals": {
         "direct_interest": 0.71,
         "related_interest": 0.0,
-        "freshness": 0.978,
+        "freshness": 0.976,
         "source_priority": 0.85
       },
       "recommendation_reason": "direct",
@@ -7684,7 +7741,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.83,
+      "rank_score": 2.82,
       "matched_interests": [
         "management_teams"
       ],
@@ -7730,7 +7787,7 @@
       "signals": {
         "direct_interest": 0.79,
         "related_interest": 0.0,
-        "freshness": 0.952,
+        "freshness": 0.949,
         "source_priority": 0.75
       },
       "recommendation_reason": "direct",
@@ -7741,7 +7798,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.83,
+      "rank_score": 2.82,
       "matched_interests": [
         "github_devops"
       ],
@@ -7787,7 +7844,7 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.946,
+        "freshness": 0.944,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -7844,7 +7901,7 @@
       "signals": {
         "direct_interest": 1.25,
         "related_interest": 0.0,
-        "freshness": 0.756,
+        "freshness": 0.755,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -7855,7 +7912,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.82,
+      "rank_score": 2.81,
       "matched_interests": [
         "obsidian_pkm"
       ],
@@ -7864,6 +7921,63 @@
       ],
       "title_ja": "Obsidian 2026.10.27 公開 (公開)",
       "summary_ja": "改善 ハイライト色のためのサポートを追加: ۰۪۫, 🟠, 🟡, 🟢, 🟢, 🟢, 🟣, 🟣. ハイライトの開始時に色 emoji を追加します。例: == 年赤の Highlights== . メルマイド図とグラフは、Pele を使用してレンダリングされます。 図は、サイトの色やフォントを読み込み、ズームとパンニングをサポートします。 もはや壊れていない 固定 ミスイン"
+    },
+    {
+      "id": "fe81b48848e39c9a",
+      "title": "Quoting Gilad Edelman",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience,",
+      "published_at": "2026-12-18T00:27:27+00:00",
+      "source": "Simon Willison's Weblog",
+      "source_id": "simon_willison",
+      "source_kind": "blog",
+      "source_category": "other",
+      "genre": "ai",
+      "primary_category": "ai",
+      "topics": [
+        {
+          "id": "llm_ai_tools",
+          "score": 0.25
+        }
+      ],
+      "topic_ids": [
+        "llm_ai_tools"
+      ],
+      "topic_labels": [
+        "AIツール・サービス"
+      ],
+      "topic_scores": {
+        "llm_ai_tools": 0.25
+      },
+      "matched_signals": [],
+      "positive_signals": [],
+      "matched_combinations": [],
+      "content_type": "analysis",
+      "item_type": "analysis",
+      "reading_depth": "standard",
+      "signals": {
+        "direct_interest": 0.75,
+        "related_interest": 0.0,
+        "freshness": 0.944,
+        "source_priority": 0.85
+      },
+      "recommendation_reason": "direct",
+      "interest_score": 0.75,
+      "score": 0.75,
+      "score_components": {
+        "topics": 0.75,
+        "signals": 0.0,
+        "combinations": 0.0
+      },
+      "rank_score": 2.79,
+      "matched_interests": [
+        "llm_ai_tools"
+      ],
+      "matched_labels": [
+        "AIツール・サービス"
+      ],
+      "title_ja": "キルド・エデルマン",
+      "summary_ja": "ここの犠牲者は、不正なことのない作家です, 自分の言葉を選ぶ人は、昔ながらの方法で洗練された方法 - つまり、, 情緒的なコストを励まし、それらを置きます, 一方、他の後, 最終的に, 多分, 彼らは世界に送信するのに十分な何かを持っています... 観客で自分のショットを失うために,"
     },
     {
       "id": "f8821e21fa85c885",
@@ -7901,7 +8015,7 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.944,
+        "freshness": 0.941,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -7912,7 +8026,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.8,
+      "rank_score": 2.79,
       "matched_interests": [
         "llm_ai_tools"
       ],
@@ -7958,65 +8072,8 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.943,
+        "freshness": 0.94,
         "source_priority": 0.9
-      },
-      "recommendation_reason": "direct",
-      "interest_score": 0.75,
-      "score": 0.75,
-      "score_components": {
-        "topics": 0.75,
-        "signals": 0.0,
-        "combinations": 0.0
-      },
-      "rank_score": 2.8,
-      "matched_interests": [
-        "llm_ai_tools"
-      ],
-      "matched_labels": [
-        "AIツール・サービス"
-      ],
-      "title_ja": "2026年にクリエイティブ・ツールについて教えていただきました。",
-      "summary_ja": "さまざまな芸術作品のスクロールコラージュ"
-    },
-    {
-      "id": "fe81b48848e39c9a",
-      "title": "Quoting Gilad Edelman",
-      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-      "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience,",
-      "published_at": "2026-12-18T00:27:27+00:00",
-      "source": "Simon Willison's Weblog",
-      "source_id": "simon_willison",
-      "source_kind": "blog",
-      "source_category": "other",
-      "genre": "ai",
-      "primary_category": "ai",
-      "topics": [
-        {
-          "id": "llm_ai_tools",
-          "score": 0.25
-        }
-      ],
-      "topic_ids": [
-        "llm_ai_tools"
-      ],
-      "topic_labels": [
-        "AIツール・サービス"
-      ],
-      "topic_scores": {
-        "llm_ai_tools": 0.25
-      },
-      "matched_signals": [],
-      "positive_signals": [],
-      "matched_combinations": [],
-      "content_type": "analysis",
-      "item_type": "analysis",
-      "reading_depth": "standard",
-      "signals": {
-        "direct_interest": 0.75,
-        "related_interest": 0.0,
-        "freshness": 0.946,
-        "source_priority": 0.85
       },
       "recommendation_reason": "direct",
       "interest_score": 0.75,
@@ -8033,8 +8090,8 @@
       "matched_labels": [
         "AIツール・サービス"
       ],
-      "title_ja": "キルド・エデルマン",
-      "summary_ja": "ここの犠牲者は、不正なことのない作家です, 自分の言葉を選ぶ人は、昔ながらの方法で洗練された方法 - つまり、, 情緒的なコストを励まし、それらを置きます, 一方、他の後, 最終的に, 多分, 彼らは世界に送信するのに十分な何かを持っています... 観客で自分のショットを失うために,"
+      "title_ja": "2026年にクリエイティブ・ツールについて教えていただきました。",
+      "summary_ja": "さまざまな芸術作品のスクロールコラージュ"
     },
     {
       "id": "32029b0487082466",
@@ -8072,7 +8129,7 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.928,
+        "freshness": 0.925,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -8083,7 +8140,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.78,
+      "rank_score": 2.77,
       "matched_interests": [
         "llm_ai_tools"
       ],
@@ -8129,7 +8186,7 @@
       "signals": {
         "direct_interest": 0.79,
         "related_interest": 0.0,
-        "freshness": 0.919,
+        "freshness": 0.916,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -8140,7 +8197,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.78,
+      "rank_score": 2.77,
       "matched_interests": [
         "apple_ecosystem"
       ],
@@ -8186,7 +8243,7 @@
       "signals": {
         "direct_interest": 1.0,
         "related_interest": 0.0,
-        "freshness": 0.83,
+        "freshness": 0.827,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -8206,6 +8263,63 @@
       ],
       "title_ja": "OpenRouterのポスト量子暗号化へのアプローチ",
       "summary_ja": "OpenRouter と Stripe は、最近のガイダンスの泌尿組織に認識され、後量暗号化への移行を加速します。 これらの開発が OpenRouter のシステム、Stripe のシステム、またはデータに影響を受けたことを示すものではありません。"
+    },
+    {
+      "id": "bd74b10af66b9cf0",
+      "title": "Obsidian 1.14.5 Desktop (Public)",
+      "url": "https://obsidian.md/changelog/2026-10-22-desktop-v1.14.5/",
+      "summary": "This release updates Electron from 43.7.5 to 43.8.3 , which includes several important security fixes . Download Obsidian from our website and reinstall the app.",
+      "published_at": "2026-10-22T00:00:00+00:00",
+      "source": "Obsidian Changelog",
+      "source_id": "obsidian_changelog",
+      "source_kind": "official",
+      "source_category": "knowledge",
+      "genre": "knowledge",
+      "primary_category": "knowledge",
+      "topics": [
+        {
+          "id": "obsidian_pkm",
+          "score": 0.333
+        }
+      ],
+      "topic_ids": [
+        "obsidian_pkm"
+      ],
+      "topic_labels": [
+        "Obsidian・PKM"
+      ],
+      "topic_scores": {
+        "obsidian_pkm": 0.333
+      },
+      "matched_signals": [],
+      "positive_signals": [],
+      "matched_combinations": [],
+      "content_type": "release",
+      "item_type": "release",
+      "reading_depth": "standard",
+      "signals": {
+        "direct_interest": 1.25,
+        "related_interest": 0.0,
+        "freshness": 0.734,
+        "source_priority": 0.95
+      },
+      "recommendation_reason": "direct",
+      "interest_score": 1.25,
+      "score": 1.25,
+      "score_components": {
+        "topics": 1.25,
+        "signals": 0.0,
+        "combinations": 0.0
+      },
+      "rank_score": 2.76,
+      "matched_interests": [
+        "obsidian_pkm"
+      ],
+      "matched_labels": [
+        "Obsidian・PKM"
+      ],
+      "title_ja": "Obsidian 1.14.5 デスクトップ (公開)",
+      "summary_ja": "このリリースは、43.7.5から43.8.3までの電子を更新し、いくつかの重要なセキュリティ修正が含まれています。 当社のウェブサイトからObsidianをダウンロードし、アプリを再インストールします。"
     },
     {
       "id": "aca105769d5e26ac",
@@ -8243,7 +8357,7 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.928,
+        "freshness": 0.925,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -8254,7 +8368,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.76,
+      "rank_score": 2.75,
       "matched_interests": [
         "llm_ai_tools"
       ],
@@ -8300,7 +8414,7 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.926,
+        "freshness": 0.924,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -8311,7 +8425,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.76,
+      "rank_score": 2.75,
       "matched_interests": [
         "llm_ai_tools"
       ],
@@ -8357,7 +8471,7 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.926,
+        "freshness": 0.924,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -8368,7 +8482,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.76,
+      "rank_score": 2.75,
       "matched_interests": [
         "llm_ai_tools"
       ],
@@ -8414,7 +8528,7 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.921,
+        "freshness": 0.919,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -8425,7 +8539,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.76,
+      "rank_score": 2.75,
       "matched_interests": [
         "llm_ai_tools"
       ],
@@ -8471,7 +8585,7 @@
       "signals": {
         "direct_interest": 1.0,
         "related_interest": 0.0,
-        "freshness": 0.828,
+        "freshness": 0.825,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -8482,7 +8596,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.76,
+      "rank_score": 2.75,
       "matched_interests": [
         "llm_ai_tools"
       ],
@@ -8491,63 +8605,6 @@
       ],
       "title_ja": "ジェミニ API のミッドコンバーセーション手順について紹介",
       "summary_ja": "ミッド会話の指示とツールの変更プレビュー"
-    },
-    {
-      "id": "bd74b10af66b9cf0",
-      "title": "Obsidian 1.14.5 Desktop (Public)",
-      "url": "https://obsidian.md/changelog/2026-10-22-desktop-v1.14.5/",
-      "summary": "This release updates Electron from 43.7.5 to 43.8.3 , which includes several important security fixes . Download Obsidian from our website and reinstall the app.",
-      "published_at": "2026-10-22T00:00:00+00:00",
-      "source": "Obsidian Changelog",
-      "source_id": "obsidian_changelog",
-      "source_kind": "official",
-      "source_category": "knowledge",
-      "genre": "knowledge",
-      "primary_category": "knowledge",
-      "topics": [
-        {
-          "id": "obsidian_pkm",
-          "score": 0.333
-        }
-      ],
-      "topic_ids": [
-        "obsidian_pkm"
-      ],
-      "topic_labels": [
-        "Obsidian・PKM"
-      ],
-      "topic_scores": {
-        "obsidian_pkm": 0.333
-      },
-      "matched_signals": [],
-      "positive_signals": [],
-      "matched_combinations": [],
-      "content_type": "release",
-      "item_type": "release",
-      "reading_depth": "standard",
-      "signals": {
-        "direct_interest": 1.25,
-        "related_interest": 0.0,
-        "freshness": 0.736,
-        "source_priority": 0.95
-      },
-      "recommendation_reason": "direct",
-      "interest_score": 1.25,
-      "score": 1.25,
-      "score_components": {
-        "topics": 1.25,
-        "signals": 0.0,
-        "combinations": 0.0
-      },
-      "rank_score": 2.76,
-      "matched_interests": [
-        "obsidian_pkm"
-      ],
-      "matched_labels": [
-        "Obsidian・PKM"
-      ],
-      "title_ja": "Obsidian 1.14.5 デスクトップ (公開)",
-      "summary_ja": "このリリースは、43.7.5から43.8.3までの電子を更新し、いくつかの重要なセキュリティ修正が含まれています。 当社のウェブサイトからObsidianをダウンロードし、アプリを再インストールします。"
     },
     {
       "id": "fef45c746e8224d7",
@@ -8585,7 +8642,7 @@
       "signals": {
         "direct_interest": 0.68,
         "related_interest": 0.0,
-        "freshness": 0.952,
+        "freshness": 0.95,
         "source_priority": 0.85
       },
       "recommendation_reason": "direct",
@@ -8596,7 +8653,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.74,
+      "rank_score": 2.73,
       "matched_interests": [
         "programming"
       ],
@@ -8642,7 +8699,7 @@
       "signals": {
         "direct_interest": 0.68,
         "related_interest": 0.0,
-        "freshness": 0.938,
+        "freshness": 0.936,
         "source_priority": 0.85
       },
       "recommendation_reason": "direct",
@@ -8653,7 +8710,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.71,
+      "rank_score": 2.7,
       "matched_interests": [
         "programming"
       ],
@@ -8706,7 +8763,7 @@
       "signals": {
         "direct_interest": 1.8,
         "related_interest": 0.0,
-        "freshness": 0.537,
+        "freshness": 0.535,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -8717,7 +8774,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.7,
+      "rank_score": 2.69,
       "matched_interests": [
         "input_devices",
         "maker_projects"
@@ -8765,7 +8822,7 @@
       "signals": {
         "direct_interest": 0.9,
         "related_interest": 0.0,
-        "freshness": 0.83,
+        "freshness": 0.827,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -8776,7 +8833,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.68,
+      "rank_score": 2.67,
       "matched_interests": [
         "ai_coding"
       ],
@@ -8822,7 +8879,7 @@
       "signals": {
         "direct_interest": 1.31,
         "related_interest": 0.0,
-        "freshness": 0.685,
+        "freshness": 0.683,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -8879,7 +8936,7 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.886,
+        "freshness": 0.883,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -8936,7 +8993,7 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.886,
+        "freshness": 0.883,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -8993,7 +9050,7 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.886,
+        "freshness": 0.883,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -9050,7 +9107,7 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.885,
+        "freshness": 0.883,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -9107,7 +9164,7 @@
       "signals": {
         "direct_interest": 0.79,
         "related_interest": 0.0,
-        "freshness": 0.869,
+        "freshness": 0.866,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -9127,63 +9184,6 @@
       ],
       "title_ja": "Hello Developer 2026年12月",
       "summary_ja": "今月号では、エージェントコーディングの新ビデオシリーズを視聴して、今年のApp Store Awards受賞作をチェックし、「タッチ対応のMac」グループラボの内容などを確認しましょう。"
-    },
-    {
-      "id": "98c587ea207cb080",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-      "published_at": "2026-12-09T22:30:00+00:00",
-      "source": "Google AI Blog",
-      "source_id": "google_ai_blog",
-      "source_kind": "official",
-      "source_category": "ai",
-      "genre": "ai",
-      "primary_category": "ai",
-      "topics": [
-        {
-          "id": "llm_ai_tools",
-          "score": 0.25
-        }
-      ],
-      "topic_ids": [
-        "llm_ai_tools"
-      ],
-      "topic_labels": [
-        "AIツール・サービス"
-      ],
-      "topic_scores": {
-        "llm_ai_tools": 0.25
-      },
-      "matched_signals": [],
-      "positive_signals": [],
-      "matched_combinations": [],
-      "content_type": "news",
-      "item_type": "news",
-      "reading_depth": "standard",
-      "signals": {
-        "direct_interest": 0.75,
-        "related_interest": 0.0,
-        "freshness": 0.879,
-        "source_priority": 0.9
-      },
-      "recommendation_reason": "direct",
-      "interest_score": 0.75,
-      "score": 0.75,
-      "score_components": {
-        "topics": 0.75,
-        "signals": 0.0,
-        "combinations": 0.0
-      },
-      "rank_score": 2.65,
-      "matched_interests": [
-        "llm_ai_tools"
-      ],
-      "matched_labels": [
-        "AIツール・サービス"
-      ],
-      "title_ja": "対象となるコーディングエージェントでGoogle AI Ultraプランをお試しください",
-      "summary_ja": "Google AI Ultra と一緒に Gemini のスパークリングを示す最小の編集バナー, ライン使用 Gemini 4 直接参加するコーディングエージェントで, Amp コードのチップ, Vercel の fx, Hermes Agent, omp, OpenClaw, OpenCode, Pi."
     },
     {
       "id": "d68a54059da23736",
@@ -9221,7 +9221,7 @@
       "signals": {
         "direct_interest": 0.79,
         "related_interest": 0.0,
-        "freshness": 0.878,
+        "freshness": 0.875,
         "source_priority": 0.75
       },
       "recommendation_reason": "direct",
@@ -9241,6 +9241,63 @@
       ],
       "title_ja": "algoravesから量子コンピューティングへの創造的なコーディング",
       "summary_ja": "私たちは、計算されたアーティストと開発者のChar Stilesに座って、自分自身を制限することなく学習を維持するための手段について議論します。 投稿 algoravesから量子コンピューティングへの創造的なコーディングは、GitHubブログで最初に登場しました。"
+    },
+    {
+      "id": "98c587ea207cb080",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "published_at": "2026-12-09T22:30:00+00:00",
+      "source": "Google AI Blog",
+      "source_id": "google_ai_blog",
+      "source_kind": "official",
+      "source_category": "ai",
+      "genre": "ai",
+      "primary_category": "ai",
+      "topics": [
+        {
+          "id": "llm_ai_tools",
+          "score": 0.25
+        }
+      ],
+      "topic_ids": [
+        "llm_ai_tools"
+      ],
+      "topic_labels": [
+        "AIツール・サービス"
+      ],
+      "topic_scores": {
+        "llm_ai_tools": 0.25
+      },
+      "matched_signals": [],
+      "positive_signals": [],
+      "matched_combinations": [],
+      "content_type": "news",
+      "item_type": "news",
+      "reading_depth": "standard",
+      "signals": {
+        "direct_interest": 0.75,
+        "related_interest": 0.0,
+        "freshness": 0.877,
+        "source_priority": 0.9
+      },
+      "recommendation_reason": "direct",
+      "interest_score": 0.75,
+      "score": 0.75,
+      "score_components": {
+        "topics": 0.75,
+        "signals": 0.0,
+        "combinations": 0.0
+      },
+      "rank_score": 2.64,
+      "matched_interests": [
+        "llm_ai_tools"
+      ],
+      "matched_labels": [
+        "AIツール・サービス"
+      ],
+      "title_ja": "対象となるコーディングエージェントでGoogle AI Ultraプランをお試しください",
+      "summary_ja": "Google AI Ultra と一緒に Gemini のスパークリングを示す最小の編集バナー, ライン使用 Gemini 4 直接参加するコーディングエージェントで, Amp コードのチップ, Vercel の fx, Hermes Agent, omp, OpenClaw, OpenCode, Pi."
     },
     {
       "id": "4a6f7f2157a1cdc1",
@@ -9278,7 +9335,7 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.877,
+        "freshness": 0.875,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -9335,7 +9392,7 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.871,
+        "freshness": 0.869,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -9346,7 +9403,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.64,
+      "rank_score": 2.63,
       "matched_interests": [
         "llm_ai_tools"
       ],
@@ -9392,7 +9449,7 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.869,
+        "freshness": 0.866,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -9449,7 +9506,7 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.869,
+        "freshness": 0.866,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -9469,6 +9526,63 @@
       ],
       "title_ja": "ナノバナナ3で画像を作成・編集する、最高のイメージモデルです。",
       "summary_ja": "ナノバナナ3でGoogle検索で画像を作成および編集します。 正確なステップバイステップの編集と透明な背景をお楽しみください。 新着情報を見る"
+    },
+    {
+      "id": "67dab2c0eb17dbec",
+      "title": "Run DeepSeek, Kimi and GLM on US or EU Servers",
+      "url": "https://openrouter.ai/blog/insights/run-deepseek-us-eu-servers/",
+      "summary": "Teams at US and EU companies want to use models from DeepSeek, Moonshot AI (Kimi), Z.ai (GLM), MiniMax, and Alibaba (Qwen), but their security teams won't allow prompts to go to servers in China. You can run DeepSeek on US servers today, and most of the other models too. The labs publish their model weights, and provid",
+      "published_at": "2026-12-03T00:00:00+00:00",
+      "source": "OpenRouter Blog",
+      "source_id": "openrouter_blog",
+      "source_kind": "official",
+      "source_category": "ai",
+      "genre": "ai",
+      "primary_category": "ai",
+      "topics": [
+        {
+          "id": "foundation_models",
+          "score": 0.25
+        }
+      ],
+      "topic_ids": [
+        "foundation_models"
+      ],
+      "topic_labels": [
+        "基盤モデル・新モデル"
+      ],
+      "topic_scores": {
+        "foundation_models": 0.25
+      },
+      "matched_signals": [],
+      "positive_signals": [],
+      "matched_combinations": [],
+      "content_type": "news",
+      "item_type": "news",
+      "reading_depth": "standard",
+      "signals": {
+        "direct_interest": 0.86,
+        "related_interest": 0.0,
+        "freshness": 0.819,
+        "source_priority": 0.95
+      },
+      "recommendation_reason": "direct",
+      "interest_score": 0.86,
+      "score": 0.86,
+      "score_components": {
+        "topics": 0.86,
+        "signals": 0.0,
+        "combinations": 0.0
+      },
+      "rank_score": 2.62,
+      "matched_interests": [
+        "foundation_models"
+      ],
+      "matched_labels": [
+        "基盤モデル・新モデル"
+      ],
+      "title_ja": "米国またはEUサーバーでDeepSeek、Kimi、GLMを実行",
+      "summary_ja": "米国とEUの企業では、DeepSeek、Moonshot AI(Kimi)、Z.ai(GLM)、MiniMax、Alibaba(Qwen)のモデルを使いたいが、そのセキュリティチームは中国でサーバーに行くプロンプトを許可しません。 米国サーバーでDeepSeekを実行できます。他のほとんどのモデルも利用できます。 ラボはモデルの重みを公表し、プロファイド"
     },
     {
       "id": "ce3f671bc8da9394",
@@ -9506,7 +9620,7 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.863,
+        "freshness": 0.86,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -9517,7 +9631,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.62,
+      "rank_score": 2.61,
       "matched_interests": [
         "llm_ai_tools"
       ],
@@ -9563,7 +9677,7 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.863,
+        "freshness": 0.86,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -9574,7 +9688,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.62,
+      "rank_score": 2.61,
       "matched_interests": [
         "llm_ai_tools"
       ],
@@ -9583,63 +9697,6 @@
       ],
       "title_ja": "LLMのSemanticキャッシュ:それがどのように機能するか、それが間違った答えをサーブするとき",
       "summary_ja": "Semanticキャッシュを使用すると、アプリが既に支払われた回答を再使用することができます。 ユーザーがボットが異なる言葉で前に回答したことを尋ねると、再びモデルを呼び出す代わりに保存された回答を送信します。 ビルドする通常の方法は、各質問を埋め込むことです。"
-    },
-    {
-      "id": "67dab2c0eb17dbec",
-      "title": "Run DeepSeek, Kimi and GLM on US or EU Servers",
-      "url": "https://openrouter.ai/blog/insights/run-deepseek-us-eu-servers/",
-      "summary": "Teams at US and EU companies want to use models from DeepSeek, Moonshot AI (Kimi), Z.ai (GLM), MiniMax, and Alibaba (Qwen), but their security teams won't allow prompts to go to servers in China. You can run DeepSeek on US servers today, and most of the other models too. The labs publish their model weights, and provid",
-      "published_at": "2026-12-03T00:00:00+00:00",
-      "source": "OpenRouter Blog",
-      "source_id": "openrouter_blog",
-      "source_kind": "official",
-      "source_category": "ai",
-      "genre": "ai",
-      "primary_category": "ai",
-      "topics": [
-        {
-          "id": "foundation_models",
-          "score": 0.25
-        }
-      ],
-      "topic_ids": [
-        "foundation_models"
-      ],
-      "topic_labels": [
-        "基盤モデル・新モデル"
-      ],
-      "topic_scores": {
-        "foundation_models": 0.25
-      },
-      "matched_signals": [],
-      "positive_signals": [],
-      "matched_combinations": [],
-      "content_type": "news",
-      "item_type": "news",
-      "reading_depth": "standard",
-      "signals": {
-        "direct_interest": 0.86,
-        "related_interest": 0.0,
-        "freshness": 0.821,
-        "source_priority": 0.95
-      },
-      "recommendation_reason": "direct",
-      "interest_score": 0.86,
-      "score": 0.86,
-      "score_components": {
-        "topics": 0.86,
-        "signals": 0.0,
-        "combinations": 0.0
-      },
-      "rank_score": 2.62,
-      "matched_interests": [
-        "foundation_models"
-      ],
-      "matched_labels": [
-        "基盤モデル・新モデル"
-      ],
-      "title_ja": "米国またはEUサーバーでDeepSeek、Kimi、GLMを実行",
-      "summary_ja": "米国とEUの企業では、DeepSeek、Moonshot AI(Kimi)、Z.ai(GLM)、MiniMax、Alibaba(Qwen)のモデルを使いたいが、そのセキュリティチームは中国でサーバーに行くプロンプトを許可しません。 米国サーバーでDeepSeekを実行できます。他のほとんどのモデルも利用できます。 ラボはモデルの重みを公表し、プロファイド"
     },
     {
       "id": "dee02c66f427301e",
@@ -9677,7 +9734,7 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.861,
+        "freshness": 0.858,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -9734,7 +9791,7 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.855,
+        "freshness": 0.852,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -9745,7 +9802,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.6,
+      "rank_score": 2.59,
       "matched_interests": [
         "llm_ai_tools"
       ],
@@ -9791,7 +9848,7 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.855,
+        "freshness": 0.852,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -9802,7 +9859,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.6,
+      "rank_score": 2.59,
       "matched_interests": [
         "llm_ai_tools"
       ],
@@ -9848,7 +9905,7 @@
       "signals": {
         "direct_interest": 0.79,
         "related_interest": 0.0,
-        "freshness": 0.826,
+        "freshness": 0.824,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -9859,7 +9916,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.56,
+      "rank_score": 2.55,
       "matched_interests": [
         "apple_ecosystem"
       ],
@@ -9905,7 +9962,7 @@
       "signals": {
         "direct_interest": 1.25,
         "related_interest": 0.0,
-        "freshness": 0.648,
+        "freshness": 0.647,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -9962,7 +10019,7 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.83,
+        "freshness": 0.827,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -10019,7 +10076,7 @@
       "signals": {
         "direct_interest": 1.25,
         "related_interest": 0.0,
-        "freshness": 0.648,
+        "freshness": 0.647,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -10076,7 +10133,7 @@
       "signals": {
         "direct_interest": 1.25,
         "related_interest": 0.0,
-        "freshness": 0.648,
+        "freshness": 0.647,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -10095,7 +10152,7 @@
         "Obsidian・PKM"
       ],
       "title_ja": "Obsidian 1.14.4 デスクトップ(ほぼアクセス)",
-      "summary_ja": "改善ベース:カンバン列の右クリックメニューに「非表示列」を追加。 ベース:「新しいベースを作成する」で作られたベースは、「テーブル」ではなく、最初のビュー「ビュー」という名前になりました。 ファイルエクスプローラ、ブックマーク、アウトライン、および同期ビューを検索すると、各アイテムのフルパスが一致します。 用語(例:-アーカイブ)を除く"
+      "summary_ja": "改善ベース:カンバン列の右クリックメニューに「非表示列」を追加。 ベース:「新しいベースを作成する」で作られたベースは、「テーブル」ではなく、最初のビュー「ビュー」という名前になりました。 ファイルエクスプローラ、ブックマーク、アウトライン、および同期ビューで検索すると、各アイテムのフルパスが表示されます。 用語(例:-Archive )を除く"
     },
     {
       "id": "419472b3516e0a5e",
@@ -10133,7 +10190,7 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.821,
+        "freshness": 0.819,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -10190,7 +10247,7 @@
       "signals": {
         "direct_interest": 0.75,
         "related_interest": 0.0,
-        "freshness": 0.813,
+        "freshness": 0.81,
         "source_priority": 0.95
       },
       "recommendation_reason": "direct",
@@ -10330,7 +10387,7 @@
       "signals": {
         "direct_interest": 1.31,
         "related_interest": 0.0,
-        "freshness": 0.578,
+        "freshness": 0.575,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -10341,7 +10398,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.4,
+      "rank_score": 2.39,
       "matched_interests": [
         "apple_ecosystem"
       ],
@@ -10387,7 +10444,7 @@
       "signals": {
         "direct_interest": 1.31,
         "related_interest": 0.0,
-        "freshness": 0.577,
+        "freshness": 0.574,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -10451,7 +10508,7 @@
       "signals": {
         "direct_interest": 1.8,
         "related_interest": 0.0,
-        "freshness": 0.421,
+        "freshness": 0.418,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -10462,7 +10519,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.37,
+      "rank_score": 2.36,
       "matched_interests": [
         "input_devices",
         "maker_projects"
@@ -10524,7 +10581,7 @@
       "signals": {
         "direct_interest": 3.45,
         "related_interest": 0.0,
-        "freshness": 0.056,
+        "freshness": 0.055,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -10535,7 +10592,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.3,
+      "rank_score": 2.29,
       "matched_interests": [
         "obsidian_pkm",
         "github_devops",
@@ -10585,7 +10642,7 @@
       "signals": {
         "direct_interest": 0.79,
         "related_interest": 0.0,
-        "freshness": 0.696,
+        "freshness": 0.694,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -10649,7 +10706,7 @@
       "signals": {
         "direct_interest": 1.8,
         "related_interest": 0.0,
-        "freshness": 0.362,
+        "freshness": 0.36,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -10660,7 +10717,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.21,
+      "rank_score": 2.2,
       "matched_interests": [
         "input_devices",
         "maker_projects"
@@ -10708,7 +10765,7 @@
       "signals": {
         "direct_interest": 0.79,
         "related_interest": 0.0,
-        "freshness": 0.654,
+        "freshness": 0.651,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -10754,7 +10811,7 @@
       "signals": {
         "direct_interest": 0.0,
         "related_interest": 0.0,
-        "freshness": 0.988,
+        "freshness": 0.985,
         "source_priority": 0.85
       },
       "recommendation_reason": "latest",
@@ -10765,11 +10822,11 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.15,
+      "rank_score": 2.14,
       "matched_interests": [],
       "matched_labels": [],
       "title_ja": "Datasette の OpenTelemetry トレイスを使用して、遅い SQL (Datasette Advent Day 22) を修正します。",
-      "summary_ja": "DatasetteでOpenTelemetryトレースを使用して、遅いSQL(Datasette Advent Day 22)を修正しました。 Alex Garciaは、今年の以前のDatasetteにOpenTelemetryサポートを追加しました。 今日のDatasette Adventビデオでは、7,000,000便上に構築されたダッシュボードで遅いSQLクエリを追跡し、インデックスで修正しました。 ビデオ機能"
+      "summary_ja": "Datasette で OpenTelemetry Traces を使用して、遅い SQL (Datasette Advent Day 22) Alex Garcia が、今年以前の Datasette に OpenTelemetry サポートを追加しました。 今日のDatasette Adventビデオでは、7,000,000便上に構築されたダッシュボードで遅いSQLクエリを追跡し、インデックスで修正しました。 ビデオ機能"
     },
     {
       "id": "72cbfab874106dee",
@@ -10796,7 +10853,7 @@
       "signals": {
         "direct_interest": 0.0,
         "related_interest": 0.0,
-        "freshness": 0.988,
+        "freshness": 0.985,
         "source_priority": 0.85
       },
       "recommendation_reason": "latest",
@@ -10807,18 +10864,102 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.15,
+      "rank_score": 2.14,
       "matched_interests": [],
       "matched_labels": [],
       "title_ja": "アスジグジップ 0.4",
       "summary_ja": "リリース: asgi-gzip 0.4 私の asgi-gzip ライブラリは、スクレイピング技術を使用して Starlette から gzip 圧縮サポートを模倣し、そのライブラリの変更を警告します。 このリリースでは、スレッド内の大きな応答の圧縮タスクを実行するなど、Starlette の最新の実装までキャッチします(Pyodide を除く)"
     },
     {
-      "id": "d8e53533c43aa8ac",
-      "title": "Merry Christmascene!",
-      "url": "https://hackaday.com/2026/12/23/merry-christmascene/",
-      "summary": "Christmascene is what you get when chemists from the International Iberian Nanotechnology Laboratory (INL), in Portugal, Empa in Switzerland, TU Dresden, and the Max Planck Institute of Microstructure Physics in …read more",
-      "published_at": "2026-12-24T06:00:38+00:00",
+      "id": "d172c626b03297e0",
+      "title": "First STEM Project: Two Coils, One Transistor, No Soldering",
+      "url": "https://hackaday.com/2026/12/24/first-stem-project-two-coils-one-transistor-no-soldering/",
+      "summary": "It seems like there’s always that one project that gets a person started down the road to electronic hackery early in life. Maybe blinking an LED, or perhaps shifting a register. …read more",
+      "published_at": "2026-12-24T16:30:51+00:00",
+      "source": "Hackaday",
+      "source_id": "hackaday",
+      "source_kind": "publication",
+      "source_category": "other",
+      "genre": "other",
+      "primary_category": "other",
+      "topics": [],
+      "topic_ids": [],
+      "topic_labels": [],
+      "topic_scores": {},
+      "matched_signals": [],
+      "positive_signals": [],
+      "matched_combinations": [],
+      "content_type": "news",
+      "item_type": "news",
+      "reading_depth": "standard",
+      "signals": {
+        "direct_interest": 0.0,
+        "related_interest": 0.0,
+        "freshness": 1.0,
+        "source_priority": 0.65
+      },
+      "recommendation_reason": "latest",
+      "interest_score": 0.0,
+      "score": 0.0,
+      "score_components": {
+        "topics": 0,
+        "signals": 0.0,
+        "combinations": 0.0
+      },
+      "rank_score": 2.13,
+      "matched_interests": [],
+      "matched_labels": [],
+      "title_ja": "最初のSTEMプロジェクト: 2つのコイル、1つのトランジスタ、はんだ付けしません",
+      "summary_ja": "人を取得する一つのプロジェクトが人生の初期に電子ハッカリーに道を降り始めたのは、常にあるようです。 多分LEDを点滅するか、または多分登録者を移すこと。 ...続きを読む"
+    },
+    {
+      "id": "267e33139db45aea",
+      "title": "This Week In Security: Holiday Family Security, LiteLLM, OctoPrint, Signal Proofs",
+      "url": "https://hackaday.com/2026/12/24/this-week-in-security-holiday-family-security-litellm-octoprint-signal-proofs/",
+      "summary": "It’s that time of year again for the evergreen content gimmick: statistically speaking, you’re probably about to be home with family, and sooner or later someone is going to hand …read more",
+      "published_at": "2026-12-24T15:00:25+00:00",
+      "source": "Hackaday",
+      "source_id": "hackaday",
+      "source_kind": "publication",
+      "source_category": "other",
+      "genre": "other",
+      "primary_category": "other",
+      "topics": [],
+      "topic_ids": [],
+      "topic_labels": [],
+      "topic_scores": {},
+      "matched_signals": [],
+      "positive_signals": [],
+      "matched_combinations": [],
+      "content_type": "news",
+      "item_type": "news",
+      "reading_depth": "standard",
+      "signals": {
+        "direct_interest": 0.0,
+        "related_interest": 0.0,
+        "freshness": 0.999,
+        "source_priority": 0.65
+      },
+      "recommendation_reason": "latest",
+      "interest_score": 0.0,
+      "score": 0.0,
+      "score_components": {
+        "topics": 0,
+        "signals": 0.0,
+        "combinations": 0.0
+      },
+      "rank_score": 2.13,
+      "matched_interests": [],
+      "matched_labels": [],
+      "title_ja": "セキュリティの今週:休日の家族のセキュリティ、Litem、OctoPrint、信号の証拠",
+      "summary_ja": "それは、常緑豊かなコンテンツのギミックのために再び1年の時間です:統計的に言えば、あなたはおそらく家族と一緒に家になることについてです、そして早くまたは後で誰かが手に行くつもりです...もっと"
+    },
+    {
+      "id": "3b8204b93c6cba31",
+      "title": "The Voyager 1 Spacecraft Returns Science Data Again",
+      "url": "https://hackaday.com/2026/12/24/the-voyager-1-spacecraft-returns-science-data-again/",
+      "summary": "On November 14 of this year the Voyager 1 spacecraft abruptly ceased sending science and engineering data, leaving only the carrier signal as the sole sign that the spacecraft was still …read more",
+      "published_at": "2026-12-24T12:00:43+00:00",
       "source": "Hackaday",
       "source_id": "hackaday",
       "source_kind": "publication",
@@ -10852,6 +10993,48 @@
       "rank_score": 2.13,
       "matched_interests": [],
       "matched_labels": [],
+      "title_ja": "Voyager 1 宇宙船が再び科学データを返す",
+      "summary_ja": "今年11月14日、Voyager 1宇宙船は突然科学と工学データを送信しなくなり、宇宙船がまだあった唯一の兆候としてキャリア信号だけを残しました...もっと"
+    },
+    {
+      "id": "d8e53533c43aa8ac",
+      "title": "Merry Christmascene!",
+      "url": "https://hackaday.com/2026/12/23/merry-christmascene/",
+      "summary": "Christmascene is what you get when chemists from the International Iberian Nanotechnology Laboratory (INL), in Portugal, Empa in Switzerland, TU Dresden, and the Max Planck Institute of Microstructure Physics in …read more",
+      "published_at": "2026-12-24T06:00:38+00:00",
+      "source": "Hackaday",
+      "source_id": "hackaday",
+      "source_kind": "publication",
+      "source_category": "other",
+      "genre": "other",
+      "primary_category": "other",
+      "topics": [],
+      "topic_ids": [],
+      "topic_labels": [],
+      "topic_scores": {},
+      "matched_signals": [],
+      "positive_signals": [],
+      "matched_combinations": [],
+      "content_type": "news",
+      "item_type": "news",
+      "reading_depth": "standard",
+      "signals": {
+        "direct_interest": 0.0,
+        "related_interest": 0.0,
+        "freshness": 0.996,
+        "source_priority": 0.65
+      },
+      "recommendation_reason": "latest",
+      "interest_score": 0.0,
+      "score": 0.0,
+      "score_components": {
+        "topics": 0,
+        "signals": 0.0,
+        "combinations": 0.0
+      },
+      "rank_score": 2.12,
+      "matched_interests": [],
+      "matched_labels": [],
       "title_ja": "メリークリスマス!",
       "summary_ja": "Christmasceneは、国際イベリアナノテクノロジー研究所(INL)、ポルトガル、スイスのエンパ、TU Dresden、およびマイクロ構造物理学のマックスプランク研究所からあなたが得るものです...もっと"
     },
@@ -10880,7 +11063,7 @@
       "signals": {
         "direct_interest": 0.0,
         "related_interest": 0.0,
-        "freshness": 0.997,
+        "freshness": 0.995,
         "source_priority": 0.65
       },
       "recommendation_reason": "latest",
@@ -10922,7 +11105,7 @@
       "signals": {
         "direct_interest": 0.0,
         "related_interest": 0.0,
-        "freshness": 0.996,
+        "freshness": 0.994,
         "source_priority": 0.65
       },
       "recommendation_reason": "latest",
@@ -10938,132 +11121,6 @@
       "matched_labels": [],
       "title_ja": "友人にオフ表示するルータをオーバーエンジニアリング",
       "summary_ja": "ルータは、ホームネットワークの最も重要な側面の一つです。 エイジングのGoogle WiFiルータがサポートされていないことに懸念 [ Dennis によるメイド] 新しい取得することを決めた...続きを読む"
-    },
-    {
-      "id": "0ad0c322f82b237c",
-      "title": "The Pregnancy Test Actually IS Positive for DOOM This Time",
-      "url": "https://hackaday.com/2026/12/23/the-pregnancy-test-actually-is-positive-for-doom-this-time/",
-      "summary": "Some time ago there was an (in)famous hack where DOOM was supposedly running on a pregnancy test– but relied on a bit of a brain transplant, which led to [atc1441] …read more",
-      "published_at": "2026-12-23T21:00:20+00:00",
-      "source": "Hackaday",
-      "source_id": "hackaday",
-      "source_kind": "publication",
-      "source_category": "other",
-      "genre": "other",
-      "primary_category": "other",
-      "topics": [],
-      "topic_ids": [],
-      "topic_labels": [],
-      "topic_scores": {},
-      "matched_signals": [],
-      "positive_signals": [],
-      "matched_combinations": [],
-      "content_type": "news",
-      "item_type": "news",
-      "reading_depth": "standard",
-      "signals": {
-        "direct_interest": 0.0,
-        "related_interest": 0.0,
-        "freshness": 0.995,
-        "source_priority": 0.65
-      },
-      "recommendation_reason": "latest",
-      "interest_score": 0.0,
-      "score": 0.0,
-      "score_components": {
-        "topics": 0,
-        "signals": 0.0,
-        "combinations": 0.0
-      },
-      "rank_score": 2.12,
-      "matched_interests": [],
-      "matched_labels": [],
-      "title_ja": "妊娠中テストは、実際にDOOMの肯定的です 今回は",
-      "summary_ja": "しばらく前に、DOOM が妊娠検査で実行されていた(in)famous ハックがありましたが、 [atc1441] につながった脳移植のビットに頼りました...もっと"
-    },
-    {
-      "id": "e0435f718c718542",
-      "title": "FLOSS Weekly Episode 886: You Got Bruced",
-      "url": "https://hackaday.com/2026/12/23/floss-weekly-episode-886-you-got-bruced/",
-      "summary": "This week Jonathan chats with Pr3y and Pirata about the Bruce Firmware! When the Flipper Zero was restricted in Brazil, these pentesters took matters into their own hands and wrote …read more",
-      "published_at": "2026-12-23T19:30:19+00:00",
-      "source": "Hackaday",
-      "source_id": "hackaday",
-      "source_kind": "publication",
-      "source_category": "other",
-      "genre": "other",
-      "primary_category": "other",
-      "topics": [],
-      "topic_ids": [],
-      "topic_labels": [],
-      "topic_scores": {},
-      "matched_signals": [],
-      "positive_signals": [],
-      "matched_combinations": [],
-      "content_type": "news",
-      "item_type": "news",
-      "reading_depth": "standard",
-      "signals": {
-        "direct_interest": 0.0,
-        "related_interest": 0.0,
-        "freshness": 0.995,
-        "source_priority": 0.65
-      },
-      "recommendation_reason": "latest",
-      "interest_score": 0.0,
-      "score": 0.0,
-      "score_components": {
-        "topics": 0,
-        "signals": 0.0,
-        "combinations": 0.0
-      },
-      "rank_score": 2.12,
-      "matched_interests": [],
-      "matched_labels": [],
-      "title_ja": "FLOSSウィークリーエピソード886:あなたはブルース",
-      "summary_ja": "今週のJonathanはPr3yとPirataとブルースファームウェアのチャット! フリップパーゼロがブラジルで制限されたとき、これらのペニストは自分の手で問題を取り、書きました...もっと"
-    },
-    {
-      "id": "fd8b2652b433a100",
-      "title": "2026 Supercon Talks: Thin Films for Science",
-      "url": "https://hackaday.com/2026/12/23/2026-supercon-talks-thin-films-for-science/",
-      "summary": "It’s no secret that Hackaday readers are a diverse bunch, with many different projects and problems before them. Even by our standards, though, [Baird Bankovich]’s application is unique: his lab …read more",
-      "published_at": "2026-12-23T18:00:36+00:00",
-      "source": "Hackaday",
-      "source_id": "hackaday",
-      "source_kind": "publication",
-      "source_category": "other",
-      "genre": "other",
-      "primary_category": "other",
-      "topics": [],
-      "topic_ids": [],
-      "topic_labels": [],
-      "topic_scores": {},
-      "matched_signals": [],
-      "positive_signals": [],
-      "matched_combinations": [],
-      "content_type": "news",
-      "item_type": "news",
-      "reading_depth": "standard",
-      "signals": {
-        "direct_interest": 0.0,
-        "related_interest": 0.0,
-        "freshness": 0.994,
-        "source_priority": 0.65
-      },
-      "recommendation_reason": "latest",
-      "interest_score": 0.0,
-      "score": 0.0,
-      "score_components": {
-        "topics": 0,
-        "signals": 0.0,
-        "combinations": 0.0
-      },
-      "rank_score": 2.12,
-      "matched_interests": [],
-      "matched_labels": [],
-      "title_ja": "2026 スーパーコントーク:科学のための薄膜",
-      "summary_ja": "ハッカデーの読者は、さまざまなプロジェクトや問題がそれらの前に、多様な束であるという秘密はありません。 しかし、私たちの基準によっても、, [Baird Bankovich]のアプリケーションはユニークです: 彼のラボ...もっと"
     },
     {
       "id": "bd21191587cbc5fe",
@@ -11090,7 +11147,7 @@
       "signals": {
         "direct_interest": 0.0,
         "related_interest": 0.0,
-        "freshness": 0.971,
+        "freshness": 0.968,
         "source_priority": 0.85
       },
       "recommendation_reason": "latest",
@@ -11143,7 +11200,7 @@
       "signals": {
         "direct_interest": 0.79,
         "related_interest": 0.0,
-        "freshness": 0.636,
+        "freshness": 0.633,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -11163,6 +11220,300 @@
       ],
       "title_ja": "2027年Swift Student Challengeに関するお知らせ",
       "summary_ja": "2027年Swift Student Challengeに関するご案内です！このChallengeでは、次世代の学生デベロッパがSwiftでアプリプレイグラウンドを構築し、クリエイティビティやコーディングスキルを発揮する機会を得られます。"
+    },
+    {
+      "id": "c3deb381bf7d194c",
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 7 # Comments: 0",
+      "published_at": "2026-12-24T17:05:01+00:00",
+      "source": "Hacker News via HNRSS",
+      "source_id": "hacker_news",
+      "source_kind": "community",
+      "source_category": "other",
+      "genre": "other",
+      "primary_category": "other",
+      "topics": [],
+      "topic_ids": [],
+      "topic_labels": [],
+      "topic_scores": {},
+      "matched_signals": [],
+      "positive_signals": [],
+      "matched_combinations": [],
+      "content_type": "news",
+      "item_type": "news",
+      "reading_depth": "standard",
+      "signals": {
+        "direct_interest": 0.0,
+        "related_interest": 0.0,
+        "freshness": 1.0,
+        "source_priority": 0.5
+      },
+      "recommendation_reason": "latest",
+      "interest_score": 0.0,
+      "score": 0.0,
+      "score_components": {
+        "topics": 0,
+        "signals": 0.0,
+        "combinations": 0.0
+      },
+      "rank_score": 2.1,
+      "matched_interests": [],
+      "matched_labels": [],
+      "title_ja": "メキシコのCIA駅:最後のJFK暗殺記録の秘密",
+      "summary_ja": "記事のURL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assination-records 注釈 URL: https://news.ycombinator.com/item?id=40075 ポイント: 7 # コメント: 0"
+    },
+    {
+      "id": "3b03c6e03a7c8eda",
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 qu",
+      "published_at": "2026-12-24T15:58:26+00:00",
+      "source": "Hacker News via HNRSS",
+      "source_id": "hacker_news",
+      "source_kind": "community",
+      "source_category": "other",
+      "genre": "other",
+      "primary_category": "other",
+      "topics": [],
+      "topic_ids": [],
+      "topic_labels": [],
+      "topic_scores": {},
+      "matched_signals": [],
+      "positive_signals": [],
+      "matched_combinations": [],
+      "content_type": "news",
+      "item_type": "news",
+      "reading_depth": "standard",
+      "signals": {
+        "direct_interest": 0.0,
+        "related_interest": 0.0,
+        "freshness": 0.999,
+        "source_priority": 0.5
+      },
+      "recommendation_reason": "latest",
+      "interest_score": 0.0,
+      "score": 0.0,
+      "score_components": {
+        "topics": 0,
+        "signals": 0.0,
+        "combinations": 0.0
+      },
+      "rank_score": 2.1,
+      "matched_interests": [],
+      "matched_labels": [],
+      "title_ja": "HN:メリークリスマス",
+      "summary_ja": "仮想 UM66T -- melody ROM のダンプ(再建) 源: ケン・シリフ、「クリスマスの曲を再生する小さな 1980 s の破片をリバースエンジニアリング」 単語 = 6 ビット: 4 ビット ピッチ コード + 2 ビットの長さ (00 = 8、01 = 本部、10 = ハーフ) w00: 000100 START/ループ コード w01: 011100 E5 8h Jingle Bell w02: 011100 E5 8h w03: 011101 E5 qu"
+    },
+    {
+      "id": "0e521be66783532f",
+      "title": "The Hackintosh Is Back",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 184 # Comments: 81",
+      "published_at": "2026-12-24T15:42:51+00:00",
+      "source": "Hacker News via HNRSS",
+      "source_id": "hacker_news",
+      "source_kind": "community",
+      "source_category": "other",
+      "genre": "other",
+      "primary_category": "other",
+      "topics": [],
+      "topic_ids": [],
+      "topic_labels": [],
+      "topic_scores": {},
+      "matched_signals": [],
+      "positive_signals": [],
+      "matched_combinations": [],
+      "content_type": "news",
+      "item_type": "news",
+      "reading_depth": "standard",
+      "signals": {
+        "direct_interest": 0.0,
+        "related_interest": 0.0,
+        "freshness": 0.999,
+        "source_priority": 0.5
+      },
+      "recommendation_reason": "latest",
+      "interest_score": 0.0,
+      "score": 0.0,
+      "score_components": {
+        "topics": 0,
+        "signals": 0.0,
+        "combinations": 0.0
+      },
+      "rank_score": 2.1,
+      "matched_interests": [],
+      "matched_labels": [],
+      "title_ja": "Hackintosh は バック",
+      "summary_ja": "記事のURL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ コメントのURL: https://news.ycombinator.com/item?id=51039008 ポイント: 184 #コメント: 81"
+    },
+    {
+      "id": "b22bf1504254afa2",
+      "title": "Loyal Puli 1.5",
+      "url": "https://loyal.ai/puli1.5",
+      "summary": "Article URL: https://loyal.ai/puli1.5 Comments URL: https://news.ycombinator.com/item?id=51037432 Points: 125 # Comments: 34",
+      "published_at": "2026-12-24T13:33:24+00:00",
+      "source": "Hacker News via HNRSS",
+      "source_id": "hacker_news",
+      "source_kind": "community",
+      "source_category": "other",
+      "genre": "other",
+      "primary_category": "other",
+      "topics": [],
+      "topic_ids": [],
+      "topic_labels": [],
+      "topic_scores": {},
+      "matched_signals": [],
+      "positive_signals": [],
+      "matched_combinations": [],
+      "content_type": "news",
+      "item_type": "news",
+      "reading_depth": "standard",
+      "signals": {
+        "direct_interest": 0.0,
+        "related_interest": 0.0,
+        "freshness": 0.999,
+        "source_priority": 0.5
+      },
+      "recommendation_reason": "latest",
+      "interest_score": 0.0,
+      "score": 0.0,
+      "score_components": {
+        "topics": 0,
+        "signals": 0.0,
+        "combinations": 0.0
+      },
+      "rank_score": 2.1,
+      "matched_interests": [],
+      "matched_labels": [],
+      "title_ja": "Loyal プーリ 1.5",
+      "summary_ja": "記事のURL: https://loyal.ai/puli1.5 コメントのURL: https://news.ycombinator.com/item?id=51037432 ポイント: 125 # 注釈: 34"
+    },
+    {
+      "id": "e31bf9bbf32a7844",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 796 # Comments: 482",
+      "published_at": "2026-12-24T11:33:09+00:00",
+      "source": "Hacker News via HNRSS",
+      "source_id": "hacker_news",
+      "source_kind": "community",
+      "source_category": "other",
+      "genre": "other",
+      "primary_category": "other",
+      "topics": [],
+      "topic_ids": [],
+      "topic_labels": [],
+      "topic_scores": {},
+      "matched_signals": [],
+      "positive_signals": [],
+      "matched_combinations": [],
+      "content_type": "news",
+      "item_type": "news",
+      "reading_depth": "standard",
+      "signals": {
+        "direct_interest": 0.0,
+        "related_interest": 0.0,
+        "freshness": 0.998,
+        "source_priority": 0.5
+      },
+      "recommendation_reason": "latest",
+      "interest_score": 0.0,
+      "score": 0.0,
+      "score_components": {
+        "topics": 0,
+        "signals": 0.0,
+        "combinations": 0.0
+      },
+      "rank_score": 2.1,
+      "matched_interests": [],
+      "matched_labels": [],
+      "title_ja": "Jensen Huang氏はNvidiaがフロンティアのAIモデル会社であると述べました",
+      "summary_ja": "記事のURL:https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda コメント URL: https://news.ycombinator.com/item?id=51036170 ポイント: 796 # コメント: 482"
+    },
+    {
+      "id": "78ee5b56c05ce39c",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 320 # Comments: 827",
+      "published_at": "2026-12-24T11:23:22+00:00",
+      "source": "Hacker News via HNRSS",
+      "source_id": "hacker_news",
+      "source_kind": "community",
+      "source_category": "other",
+      "genre": "other",
+      "primary_category": "other",
+      "topics": [],
+      "topic_ids": [],
+      "topic_labels": [],
+      "topic_scores": {},
+      "matched_signals": [],
+      "positive_signals": [],
+      "matched_combinations": [],
+      "content_type": "news",
+      "item_type": "news",
+      "reading_depth": "standard",
+      "signals": {
+        "direct_interest": 0.0,
+        "related_interest": 0.0,
+        "freshness": 0.998,
+        "source_priority": 0.5
+      },
+      "recommendation_reason": "latest",
+      "interest_score": 0.0,
+      "score": 0.0,
+      "score_components": {
+        "topics": 0,
+        "signals": 0.0,
+        "combinations": 0.0
+      },
+      "rank_score": 2.1,
+      "matched_interests": [],
+      "matched_labels": [],
+      "title_ja": "オランダのスマートメガネの販売をハットするオランダの裁判所の注文メタ",
+      "summary_ja": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... コメント URL: https://news.ycombinator.com/item?id=51036098 ポイント: 320 # コメント: 827"
+    },
+    {
+      "id": "90b0e86cf8e1c67a",
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "url": "https://mackgrenfell.com/berlin-wall",
+      "summary": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 134 # Comments: 66",
+      "published_at": "2026-12-24T11:07:04+00:00",
+      "source": "Hacker News via HNRSS",
+      "source_id": "hacker_news",
+      "source_kind": "community",
+      "source_category": "other",
+      "genre": "other",
+      "primary_category": "other",
+      "topics": [],
+      "topic_ids": [],
+      "topic_labels": [],
+      "topic_scores": {},
+      "matched_signals": [],
+      "positive_signals": [],
+      "matched_combinations": [],
+      "content_type": "news",
+      "item_type": "news",
+      "reading_depth": "standard",
+      "signals": {
+        "direct_interest": 0.0,
+        "related_interest": 0.0,
+        "freshness": 0.998,
+        "source_priority": 0.5
+      },
+      "recommendation_reason": "latest",
+      "interest_score": 0.0,
+      "score": 0.0,
+      "score_components": {
+        "topics": 0,
+        "signals": 0.0,
+        "combinations": 0.0
+      },
+      "rank_score": 2.1,
+      "matched_interests": [],
+      "matched_labels": [],
+      "title_ja": "ショーHN:私は3Dのベルリンの壁の5.3キロを再建しました、その1984 graffiti",
+      "summary_ja": "記事のURL: https://mackgrenfell.com/berlin-wall コメント URL: https://news.ycombinator.com/item?id=51035998 ポイント: 134 # コメント: 66"
     },
     {
       "id": "fd747523732cd860",
@@ -11200,7 +11551,7 @@
       "signals": {
         "direct_interest": 0.79,
         "related_interest": 0.0,
-        "freshness": 0.635,
+        "freshness": 0.633,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -11211,7 +11562,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.11,
+      "rank_score": 2.1,
       "matched_interests": [
         "apple_ecosystem"
       ],
@@ -11225,7 +11576,7 @@
       "id": "db78838dfa49ca02",
       "title": "New technology can diagnose four deadly diseases in an hour with little blood",
       "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-      "summary": "Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments URL: https://news.ycombinator.com/item?id=51035653 Points: 5 # Comments: 0",
+      "summary": "Article URL: https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/ Comments URL: https://news.ycombinator.com/item?id=51035653 Points: 147 # Comments: 70",
       "published_at": "2026-12-24T10:20:46+00:00",
       "source": "Hacker News via HNRSS",
       "source_id": "hacker_news",
@@ -11246,7 +11597,7 @@
       "signals": {
         "direct_interest": 0.0,
         "related_interest": 0.0,
-        "freshness": 1.0,
+        "freshness": 0.997,
         "source_priority": 0.5
       },
       "recommendation_reason": "latest",
@@ -11257,17 +11608,17 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.1,
+      "rank_score": 2.09,
       "matched_interests": [],
       "matched_labels": [],
       "title_ja": "新技術は、血液がわずか1時間で4つの致命的な病気を診断することができます",
-      "summary_ja": "記事のURL: https://conductorshare.nd.edu/news/new-technology-can-agente-four-deadly-diseases-in-an-hour/ コメントのURL: https://news.ycombinator.com/item?id=510356 ポイント: 5 #コメント: 0"
+      "summary_ja": "記事のURL: https://conductorshare.nd.edu/news/new-technology-can-agente-four-deadly-diseases-in-an-hour/ コメントのURL: https://news.ycombinator.com/item?id=510356 ポイント: 147 #コメント: 70"
     },
     {
       "id": "564c47cdfcb4bbd6",
       "title": "Samsung moves SmartThings API access behind paywall",
       "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
-      "summary": "Article URL: https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942 Comments URL: https://news.ycombinator.com/item?id=51034783 Points: 30 # Comments: 10",
+      "summary": "Article URL: https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942 Comments URL: https://news.ycombinator.com/item?id=51034783 Points: 233 # Comments: 86",
       "published_at": "2026-12-24T08:12:25+00:00",
       "source": "Hacker News via HNRSS",
       "source_id": "hacker_news",
@@ -11288,7 +11639,7 @@
       "signals": {
         "direct_interest": 0.0,
         "related_interest": 0.0,
-        "freshness": 0.999,
+        "freshness": 0.997,
         "source_priority": 0.5
       },
       "recommendation_reason": "latest",
@@ -11299,17 +11650,17 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.1,
+      "rank_score": 2.09,
       "matched_interests": [],
       "matched_labels": [],
       "title_ja": "Samsung が SmartThings API にアクセスし、ペイウォールの背後を移動",
-      "summary_ja": "記事のURL: https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942 注釈 URL: https://news.ycombinator.com/item?id=51034783 ポイント: 30 # 注釈: 10"
+      "summary_ja": "記事のURL: https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942 注釈 URL: https://news.ycombinator.com/item?id=51034783 ポイント: 233 # 注釈: 86"
     },
     {
       "id": "ce944cf735e43347",
       "title": "Derek Lowe: A Clinical Trial Nightmare",
       "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
-      "summary": "Article URL: https://www.science.org/content/blog-post/clinical-trial-nightmare Comments URL: https://news.ycombinator.com/item?id=51034426 Points: 31 # Comments: 7",
+      "summary": "Article URL: https://www.science.org/content/blog-post/clinical-trial-nightmare Comments URL: https://news.ycombinator.com/item?id=51034426 Points: 102 # Comments: 40",
       "published_at": "2026-12-24T07:18:00+00:00",
       "source": "Hacker News via HNRSS",
       "source_id": "hacker_news",
@@ -11330,7 +11681,7 @@
       "signals": {
         "direct_interest": 0.0,
         "related_interest": 0.0,
-        "freshness": 0.999,
+        "freshness": 0.996,
         "source_priority": 0.5
       },
       "recommendation_reason": "latest",
@@ -11341,17 +11692,17 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.1,
+      "rank_score": 2.09,
       "matched_interests": [],
       "matched_labels": [],
       "title_ja": "Derek Lowe: 臨床試験ナイトマーレ",
-      "summary_ja": "記事のURL: https://www.science.org/content/blog-post/clinical-trial-nightmare コメントのURL: https://news.ycombinator.com/item?id=51034426 ポイント: 31 #コメント: 7"
+      "summary_ja": "記事のURL: https://www.science.org/content/blog-post/clinical-trial-nightmare コメントのURL: https://news.ycombinator.com/item?id=51034426 ポイント: 102 #コメント: 40"
     },
     {
       "id": "d082f7bd1ef770d6",
       "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
       "url": "https://www.fermionresearch.com/research/neutrino-2/",
-      "summary": "Article URL: https://www.fermionresearch.com/research/neutrino-2/ Comments URL: https://news.ycombinator.com/item?id=51033885 Points: 348 # Comments: 157",
+      "summary": "Article URL: https://www.fermionresearch.com/research/neutrino-2/ Comments URL: https://news.ycombinator.com/item?id=51033885 Points: 622 # Comments: 293",
       "published_at": "2026-12-24T06:01:58+00:00",
       "source": "Hacker News via HNRSS",
       "source_id": "hacker_news",
@@ -11372,7 +11723,7 @@
       "signals": {
         "direct_interest": 0.0,
         "related_interest": 0.0,
-        "freshness": 0.998,
+        "freshness": 0.996,
         "source_priority": 0.5
       },
       "recommendation_reason": "latest",
@@ -11383,101 +11734,17 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.1,
+      "rank_score": 2.09,
       "matched_interests": [],
       "matched_labels": [],
       "title_ja": "Neutrino-2: 4.8 GBのフロンティア26Bの共鳴",
-      "summary_ja": "記事のURL: https://www.fermionresearch.com/research/neutrino-2/ コメントのURL: https://news.ycombinator.com/item?id=51033885 ポイント: 348 # コメント: 157"
-    },
-    {
-      "id": "23db832f17f12189",
-      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-      "url": "https://news.ycombinator.com/item?id=51031812",
-      "summary": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting. We've opened numerous support tickets and received zero response or explanation. The instance is still being billed. The error is entirely on the Vultr side, we haven't changed anything. The instance is ",
-      "published_at": "2026-12-24T01:38:28+00:00",
-      "source": "Hacker News via HNRSS",
-      "source_id": "hacker_news",
-      "source_kind": "community",
-      "source_category": "other",
-      "genre": "other",
-      "primary_category": "other",
-      "topics": [],
-      "topic_ids": [],
-      "topic_labels": [],
-      "topic_scores": {},
-      "matched_signals": [],
-      "positive_signals": [],
-      "matched_combinations": [],
-      "content_type": "news",
-      "item_type": "news",
-      "reading_depth": "standard",
-      "signals": {
-        "direct_interest": 0.0,
-        "related_interest": 0.0,
-        "freshness": 0.997,
-        "source_priority": 0.5
-      },
-      "recommendation_reason": "latest",
-      "interest_score": 0.0,
-      "score": 0.0,
-      "score_components": {
-        "topics": 0,
-        "signals": 0.0,
-        "combinations": 0.0
-      },
-      "rank_score": 2.09,
-      "matched_interests": [],
-      "matched_labels": [],
-      "title_ja": "Warn HN:Vultrサーバーを3日間停止し、到達不能に対応",
-      "summary_ja": "誰がVultrに依存している場合に、FYIだけ:当社の生産サーバーの1つが3日間ダウンされ、カウントされています。 多数のサポートチケットをオープンし、ゼロ応答や説明を受けました。 インスタンスはまだ課金されます。 エラーはVultr側で、何も変更されていない。 インスタンスは"
-    },
-    {
-      "id": "a468520f5ea6af4a",
-      "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
-      "url": "https://nissestyrelsen.dk/en/index.html",
-      "summary": "Article URL: https://nissestyrelsen.dk/en/index.html Comments URL: https://news.ycombinator.com/item?id=51031398 Points: 42 # Comments: 8",
-      "published_at": "2026-12-24T00:50:46+00:00",
-      "source": "Hacker News via HNRSS",
-      "source_id": "hacker_news",
-      "source_kind": "community",
-      "source_category": "other",
-      "genre": "other",
-      "primary_category": "other",
-      "topics": [],
-      "topic_ids": [],
-      "topic_labels": [],
-      "topic_scores": {},
-      "matched_signals": [],
-      "positive_signals": [],
-      "matched_combinations": [],
-      "content_type": "news",
-      "item_type": "news",
-      "reading_depth": "standard",
-      "signals": {
-        "direct_interest": 0.0,
-        "related_interest": 0.0,
-        "freshness": 0.997,
-        "source_priority": 0.5
-      },
-      "recommendation_reason": "latest",
-      "interest_score": 0.0,
-      "score": 0.0,
-      "score_components": {
-        "topics": 0,
-        "signals": 0.0,
-        "combinations": 0.0
-      },
-      "rank_score": 2.09,
-      "matched_interests": [],
-      "matched_labels": [],
-      "title_ja": "NisseStyrelsenへようこそ:デンマークのgnomesを扱うための政府機関",
-      "summary_ja": "記事URL: https://nissestyrelsen.dk/en/index.html コメント URL: https://news.ycombinator.com/item?id=51031398 ポイント: 42 # コメント: 8"
+      "summary_ja": "記事のURL: https://www.fermionresearch.com/research/neutrino-2/ コメントのURL: https://news.ycombinator.com/item?id=51033885 ポイント: 622 # 注釈: 293"
     },
     {
       "id": "f256c87e11d55010",
       "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
       "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-      "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 482 # Comments: 242",
+      "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 607 # Comments: 278",
       "published_at": "2026-12-23T23:53:32+00:00",
       "source": "Hacker News via HNRSS",
       "source_id": "hacker_news",
@@ -11498,7 +11765,7 @@
       "signals": {
         "direct_interest": 0.0,
         "related_interest": 0.0,
-        "freshness": 0.996,
+        "freshness": 0.994,
         "source_priority": 0.5
       },
       "recommendation_reason": "latest",
@@ -11513,13 +11780,13 @@
       "matched_interests": [],
       "matched_labels": [],
       "title_ja": "Opus 5.6 は Opus 5.5 を最も曲げるモデルとして渡します",
-      "summary_ja": "記事のURL: https://micjm.com/blog/opus-5.6-most-condescending/ コメント URL: https://news.ycombinator.com/item?id=51030873 ポイント: 482 # コメント: 242"
+      "summary_ja": "記事のURL: https://micjm.com/blog/opus-5.6-most-condescending/ コメント URL: https://news.ycombinator.com/item?id=51030873 ポイント: 607 # コメント: 278"
     },
     {
       "id": "05b59c318fae16e5",
       "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
       "url": "https://devin.ai/blog/neon-vs-opus",
-      "summary": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 358 # Comments: 121",
+      "summary": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 475 # Comments: 170",
       "published_at": "2026-12-23T23:51:07+00:00",
       "source": "Hacker News via HNRSS",
       "source_id": "hacker_news",
@@ -11540,7 +11807,7 @@
       "signals": {
         "direct_interest": 0.0,
         "related_interest": 0.0,
-        "freshness": 0.996,
+        "freshness": 0.994,
         "source_priority": 0.5
       },
       "recommendation_reason": "latest",
@@ -11555,265 +11822,13 @@
       "matched_interests": [],
       "matched_labels": [],
       "title_ja": "ネオン対オパス:ベンチマークがあなたに言うことができないものを測定しました",
-      "summary_ja": "記事のURL: https://devin.ai/blog/neon-vs-opus コメント URL: https://news.ycombinator.com/item?id=51030851 ポイント: 358 # コメント: 121"
-    },
-    {
-      "id": "54a0f9a67eeacf29",
-      "title": "The Tragedy of WebRTC",
-      "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
-      "summary": "Article URL: https://pion.ly/blog/the-tragedy-of-webrtc/ Comments URL: https://news.ycombinator.com/item?id=51029680 Points: 135 # Comments: 50",
-      "published_at": "2026-12-23T22:12:22+00:00",
-      "source": "Hacker News via HNRSS",
-      "source_id": "hacker_news",
-      "source_kind": "community",
-      "source_category": "other",
-      "genre": "other",
-      "primary_category": "other",
-      "topics": [],
-      "topic_ids": [],
-      "topic_labels": [],
-      "topic_scores": {},
-      "matched_signals": [],
-      "positive_signals": [],
-      "matched_combinations": [],
-      "content_type": "news",
-      "item_type": "news",
-      "reading_depth": "standard",
-      "signals": {
-        "direct_interest": 0.0,
-        "related_interest": 0.0,
-        "freshness": 0.996,
-        "source_priority": 0.5
-      },
-      "recommendation_reason": "latest",
-      "interest_score": 0.0,
-      "score": 0.0,
-      "score_components": {
-        "topics": 0,
-        "signals": 0.0,
-        "combinations": 0.0
-      },
-      "rank_score": 2.09,
-      "matched_interests": [],
-      "matched_labels": [],
-      "title_ja": "WebRTCの軌跡",
-      "summary_ja": "記事のURL: https://pion.ly/blog/the-tragedy-of-webrtc/ コメントのURL: https://news.ycombinator.com/item?id=51029680 ポイント: 135 # コメント: 50"
-    },
-    {
-      "id": "07fa9e6c8a97cf22",
-      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-      "summary": "Article URL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e Comments URL: https://news.ycombinator.com/item?id=51029028 Points: 217 # Comments: 116",
-      "published_at": "2026-12-23T21:18:15+00:00",
-      "source": "Hacker News via HNRSS",
-      "source_id": "hacker_news",
-      "source_kind": "community",
-      "source_category": "other",
-      "genre": "other",
-      "primary_category": "other",
-      "topics": [],
-      "topic_ids": [],
-      "topic_labels": [],
-      "topic_scores": {},
-      "matched_signals": [],
-      "positive_signals": [],
-      "matched_combinations": [],
-      "content_type": "news",
-      "item_type": "news",
-      "reading_depth": "standard",
-      "signals": {
-        "direct_interest": 0.0,
-        "related_interest": 0.0,
-        "freshness": 0.995,
-        "source_priority": 0.5
-      },
-      "recommendation_reason": "latest",
-      "interest_score": 0.0,
-      "score": 0.0,
-      "score_components": {
-        "topics": 0,
-        "signals": 0.0,
-        "combinations": 0.0
-      },
-      "rank_score": 2.09,
-      "matched_interests": [],
-      "matched_labels": [],
-      "title_ja": "DEAの規則は永久にTelehealthによって制御された物質の規定を可能にします",
-      "summary_ja": "記事のURL: https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e 注釈 URL: https://news.ycombinator.com/item?id=29028 ポイント: 217 # 注釈: 116"
-    },
-    {
-      "id": "9626845198040459",
-      "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
-      "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
-      "summary": "Article URL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/ Comments URL: https://news.ycombinator.com/item?id=51028871 Points: 129 # Comments: 46",
-      "published_at": "2026-12-23T21:04:41+00:00",
-      "source": "Hacker News via HNRSS",
-      "source_id": "hacker_news",
-      "source_kind": "community",
-      "source_category": "other",
-      "genre": "other",
-      "primary_category": "other",
-      "topics": [],
-      "topic_ids": [],
-      "topic_labels": [],
-      "topic_scores": {},
-      "matched_signals": [],
-      "positive_signals": [],
-      "matched_combinations": [],
-      "content_type": "news",
-      "item_type": "news",
-      "reading_depth": "standard",
-      "signals": {
-        "direct_interest": 0.0,
-        "related_interest": 0.0,
-        "freshness": 0.995,
-        "source_priority": 0.5
-      },
-      "recommendation_reason": "latest",
-      "interest_score": 0.0,
-      "score": 0.0,
-      "score_components": {
-        "topics": 0,
-        "signals": 0.0,
-        "combinations": 0.0
-      },
-      "rank_score": 2.09,
-      "matched_interests": [],
-      "matched_labels": [],
-      "title_ja": "運動は男性、新しい研究の提案で有利なfibrillationを引き起こしません",
-      "summary_ja": "記事のURL: https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/ 注釈 URL: https://news.ycombinator.com/item?id=51028871 ポイント: 129 # コメント: 46"
-    },
-    {
-      "id": "2b02e37a4292e211",
-      "title": "Paged Out Issue #10 [pdf]",
-      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
-      "summary": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 241 # Comments: 18",
-      "published_at": "2026-12-23T20:57:30+00:00",
-      "source": "Hacker News via HNRSS",
-      "source_id": "hacker_news",
-      "source_kind": "community",
-      "source_category": "other",
-      "genre": "other",
-      "primary_category": "other",
-      "topics": [],
-      "topic_ids": [],
-      "topic_labels": [],
-      "topic_scores": {},
-      "matched_signals": [],
-      "positive_signals": [],
-      "matched_combinations": [],
-      "content_type": "news",
-      "item_type": "news",
-      "reading_depth": "standard",
-      "signals": {
-        "direct_interest": 0.0,
-        "related_interest": 0.0,
-        "freshness": 0.995,
-        "source_priority": 0.5
-      },
-      "recommendation_reason": "latest",
-      "interest_score": 0.0,
-      "score": 0.0,
-      "score_components": {
-        "topics": 0,
-        "signals": 0.0,
-        "combinations": 0.0
-      },
-      "rank_score": 2.09,
-      "matched_interests": [],
-      "matched_labels": [],
-      "title_ja": "第10号(pdf)",
-      "summary_ja": "記事のURL: https://pagedout.institute/download/PagedOut 010.pdf コメント URL: https://news.ycombinator.com/item?id=51028780 ポイント: 241 # コメント: 18"
-    },
-    {
-      "id": "96c505a29baf425c",
-      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
-      "url": "https://hexagonmath.org/2612.06298v1",
-      "summary": "Article URL: https://hexagonmath.org/2612.06298v1 Comments URL: https://news.ycombinator.com/item?id=51028661 Points: 115 # Comments: 23",
-      "published_at": "2026-12-23T20:45:35+00:00",
-      "source": "Hacker News via HNRSS",
-      "source_id": "hacker_news",
-      "source_kind": "community",
-      "source_category": "other",
-      "genre": "other",
-      "primary_category": "other",
-      "topics": [],
-      "topic_ids": [],
-      "topic_labels": [],
-      "topic_scores": {},
-      "matched_signals": [],
-      "positive_signals": [],
-      "matched_combinations": [],
-      "content_type": "news",
-      "item_type": "news",
-      "reading_depth": "standard",
-      "signals": {
-        "direct_interest": 0.0,
-        "related_interest": 0.0,
-        "freshness": 0.995,
-        "source_priority": 0.5
-      },
-      "recommendation_reason": "latest",
-      "interest_score": 0.0,
-      "score": 0.0,
-      "score_components": {
-        "topics": 0,
-        "signals": 0.0,
-        "combinations": 0.0
-      },
-      "rank_score": 2.09,
-      "matched_interests": [],
-      "matched_labels": [],
-      "title_ja": "整数因子は、ナッシュ平衡を見つけるために減少します",
-      "summary_ja": "記事のURL: https://hexagonmath.org/2612.06298v1 コメントのURL: https://news.ycombinator.com/item?id=51028661 ポイント: 115 # コメント: 23"
-    },
-    {
-      "id": "3d910d19ce5506c0",
-      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-      "summary": "Article URL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html Comments URL: https://news.ycombinator.com/item?id=51028154 Points: 184 # Comments: 44",
-      "published_at": "2026-12-23T20:02:11+00:00",
-      "source": "Hacker News via HNRSS",
-      "source_id": "hacker_news",
-      "source_kind": "community",
-      "source_category": "other",
-      "genre": "other",
-      "primary_category": "other",
-      "topics": [],
-      "topic_ids": [],
-      "topic_labels": [],
-      "topic_scores": {},
-      "matched_signals": [],
-      "positive_signals": [],
-      "matched_combinations": [],
-      "content_type": "news",
-      "item_type": "news",
-      "reading_depth": "standard",
-      "signals": {
-        "direct_interest": 0.0,
-        "related_interest": 0.0,
-        "freshness": 0.995,
-        "source_priority": 0.5
-      },
-      "recommendation_reason": "latest",
-      "interest_score": 0.0,
-      "score": 0.0,
-      "score_components": {
-        "topics": 0,
-        "signals": 0.0,
-        "combinations": 0.0
-      },
-      "rank_score": 2.09,
-      "matched_interests": [],
-      "matched_labels": [],
-      "title_ja": "クリスマスの曲を再生する小さな1980年代のチップをリバースエンジニアリング (2021)",
-      "summary_ja": "記事のURL: http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html コメント URL: https://news.ycombinator.com/item?id=51028154 ポイント: 184 # コメント: 44"
+      "summary_ja": "記事のURL: https://devin.ai/blog/neon-vs-opus コメント URL: https://news.ycombinator.com/item?id=51030851 ポイント: 475 # コメント: 170"
     },
     {
       "id": "084667cdb110d174",
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
       "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 445 # Comments: 200",
+      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 478 # Comments: 227",
       "published_at": "2026-12-23T17:46:50+00:00",
       "source": "Hacker News via HNRSS",
       "source_id": "hacker_news",
@@ -11834,7 +11849,7 @@
       "signals": {
         "direct_interest": 0.0,
         "related_interest": 0.0,
-        "freshness": 0.994,
+        "freshness": 0.992,
         "source_priority": 0.5
       },
       "recommendation_reason": "latest",
@@ -11845,17 +11860,17 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.09,
+      "rank_score": 2.08,
       "matched_interests": [],
       "matched_labels": [],
       "title_ja": "HN を表示: AI ラボとそのモデルで HN の感情を追跡する",
-      "summary_ja": "記事のURL: https://www.adriankrebs.ch/hn-lab-sentiment/ コメントのURL: https://news.ycombinator.com/item?id=51026332 ポイント: 445 # コメント: 200"
+      "summary_ja": "記事のURL: https://www.adriankrebs.ch/hn-lab-sentiment/ コメントのURL: https://news.ycombinator.com/item?id=51026332 ポイント: 478 # コメント: 227"
     },
     {
       "id": "ca550436612e979b",
       "title": "Shellvetica",
       "url": "https://eieio.games/shellvetica/",
-      "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 1138 # Comments: 153",
+      "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 1262 # Comments: 162",
       "published_at": "2026-12-23T17:13:48+00:00",
       "source": "Hacker News via HNRSS",
       "source_id": "hacker_news",
@@ -11876,7 +11891,7 @@
       "signals": {
         "direct_interest": 0.0,
         "related_interest": 0.0,
-        "freshness": 0.994,
+        "freshness": 0.991,
         "source_priority": 0.5
       },
       "recommendation_reason": "latest",
@@ -11887,11 +11902,11 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.09,
+      "rank_score": 2.08,
       "matched_interests": [],
       "matched_labels": [],
       "title_ja": "シェルヴェチカ",
-      "summary_ja": "記事のURL: https://eieio.games/shellvetica/ 注釈 URL: https://news.ycombinator.com/item?id=51025885 ポイント: 1138 # コメント: 153"
+      "summary_ja": "記事のURL: https://eieio.games/shellvetica/ コメントのURL: https://news.ycombinator.com/item?id=51025885 ポイント: 1262 # 注釈: 162"
     },
     {
       "id": "34bfa5fb1aca45b4",
@@ -11918,7 +11933,7 @@
       "signals": {
         "direct_interest": 0.0,
         "related_interest": 0.0,
-        "freshness": 0.954,
+        "freshness": 0.951,
         "source_priority": 0.85
       },
       "recommendation_reason": "latest",
@@ -11929,7 +11944,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.08,
+      "rank_score": 2.07,
       "matched_interests": [],
       "matched_labels": [],
       "title_ja": "開いたデータポータルを検索し、データをDatasetteにインポートします(Datasette Advent Day 18)",
@@ -11960,7 +11975,7 @@
       "signals": {
         "direct_interest": 0.0,
         "related_interest": 0.0,
-        "freshness": 0.953,
+        "freshness": 0.951,
         "source_priority": 0.85
       },
       "recommendation_reason": "latest",
@@ -11971,7 +11986,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.08,
+      "rank_score": 2.07,
       "matched_interests": [],
       "matched_labels": [],
       "title_ja": "datasette-import-from-url 0.1a1 から",
@@ -12002,7 +12017,7 @@
       "signals": {
         "direct_interest": 0.0,
         "related_interest": 0.0,
-        "freshness": 0.953,
+        "freshness": 0.951,
         "source_priority": 0.85
       },
       "recommendation_reason": "latest",
@@ -12013,7 +12028,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.08,
+      "rank_score": 2.07,
       "matched_interests": [],
       "matched_labels": [],
       "title_ja": "datasette-open-data-search 0.1a0 データ",
@@ -12044,7 +12059,7 @@
       "signals": {
         "direct_interest": 0.0,
         "related_interest": 0.0,
-        "freshness": 0.952,
+        "freshness": 0.949,
         "source_priority": 0.85
       },
       "recommendation_reason": "latest",
@@ -12086,7 +12101,7 @@
       "signals": {
         "direct_interest": 0.0,
         "related_interest": 0.0,
-        "freshness": 0.949,
+        "freshness": 0.947,
         "source_priority": 0.85
       },
       "recommendation_reason": "latest",
@@ -12097,11 +12112,11 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.07,
+      "rank_score": 2.06,
       "matched_interests": [],
       "matched_labels": [],
       "title_ja": "小屋のXu",
-      "summary_ja": "シンプルなMVPから大胆で複雑な製品まで、以前の製品を構築する方法とは異なり、Al デザイン ツールは最初に広範かつ複雑なものになります。そのため、デザイナーが設計者を積極的にスケールダウンする必要があります。 2018年6月6日 ビルドするかどうかを決定する代わりに、デザイナーは、Al ツールによって生成された機能が削除される決定を行います。"
+      "summary_ja": "シンプルなMVPからビッグ・コンプレックス・プロダクトまで、従来の建築製品とは異なり、アル・デザイン・ツールはまず、設計者を積極的にスケールダウンさせる必要があります。 2018年6月6日 ビルドするかどうかを決定する代わりに、デザイナーは、Al ツールによって生成された機能が削除される決定を行います。"
     },
     {
       "id": "b7abf2cf54501b3a",
@@ -12128,7 +12143,7 @@
       "signals": {
         "direct_interest": 0.0,
         "related_interest": 0.0,
-        "freshness": 0.946,
+        "freshness": 0.943,
         "source_priority": 0.85
       },
       "recommendation_reason": "latest",
@@ -12170,7 +12185,7 @@
       "signals": {
         "direct_interest": 0.0,
         "related_interest": 0.0,
-        "freshness": 0.945,
+        "freshness": 0.943,
         "source_priority": 0.85
       },
       "recommendation_reason": "latest",
@@ -12212,7 +12227,7 @@
       "signals": {
         "direct_interest": 0.0,
         "related_interest": 0.0,
-        "freshness": 0.938,
+        "freshness": 0.936,
         "source_priority": 0.85
       },
       "recommendation_reason": "latest",
@@ -12223,7 +12238,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 2.05,
+      "rank_score": 2.04,
       "matched_interests": [],
       "matched_labels": [],
       "title_ja": "datasette-enrichments-re2 0.2a0 データシート",
@@ -12272,7 +12287,7 @@
       "signals": {
         "direct_interest": 1.8,
         "related_interest": 0.0,
-        "freshness": 0.304,
+        "freshness": 0.301,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -12331,7 +12346,7 @@
       "signals": {
         "direct_interest": 0.79,
         "related_interest": 0.0,
-        "freshness": 0.585,
+        "freshness": 0.583,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -12388,7 +12403,7 @@
       "signals": {
         "direct_interest": 0.79,
         "related_interest": 0.0,
-        "freshness": 0.569,
+        "freshness": 0.567,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -12445,7 +12460,7 @@
       "signals": {
         "direct_interest": 0.79,
         "related_interest": 0.0,
-        "freshness": 0.527,
+        "freshness": 0.525,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -12456,7 +12471,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 1.86,
+      "rank_score": 1.85,
       "matched_interests": [
         "apple_ecosystem"
       ],
@@ -12509,7 +12524,7 @@
       "signals": {
         "direct_interest": 1.8,
         "related_interest": 0.0,
-        "freshness": 0.229,
+        "freshness": 0.226,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -12568,7 +12583,7 @@
       "signals": {
         "direct_interest": 1.31,
         "related_interest": 0.0,
-        "freshness": 0.338,
+        "freshness": 0.335,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -12579,7 +12594,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 1.78,
+      "rank_score": 1.77,
       "matched_interests": [
         "apple_ecosystem"
       ],
@@ -12625,7 +12640,7 @@
       "signals": {
         "direct_interest": 1.05,
         "related_interest": 0.0,
-        "freshness": 0.404,
+        "freshness": 0.401,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -12636,7 +12651,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 1.76,
+      "rank_score": 1.75,
       "matched_interests": [
         "apple_ecosystem"
       ],
@@ -12682,7 +12697,7 @@
       "signals": {
         "direct_interest": 0.79,
         "related_interest": 0.0,
-        "freshness": 0.478,
+        "freshness": 0.475,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -12693,7 +12708,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 1.74,
+      "rank_score": 1.73,
       "matched_interests": [
         "apple_ecosystem"
       ],
@@ -12739,7 +12754,7 @@
       "signals": {
         "direct_interest": 0.79,
         "related_interest": 0.0,
-        "freshness": 0.428,
+        "freshness": 0.426,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -12796,7 +12811,7 @@
       "signals": {
         "direct_interest": 0.79,
         "related_interest": 0.0,
-        "freshness": 0.428,
+        "freshness": 0.426,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -12853,7 +12868,7 @@
       "signals": {
         "direct_interest": 1.05,
         "related_interest": 0.0,
-        "freshness": 0.343,
+        "freshness": 0.341,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -12864,7 +12879,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 1.61,
+      "rank_score": 1.6,
       "matched_interests": [
         "apple_ecosystem"
       ],
@@ -12917,7 +12932,7 @@
       "signals": {
         "direct_interest": 1.8,
         "related_interest": 0.0,
-        "freshness": 0.129,
+        "freshness": 0.126,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -12976,7 +12991,7 @@
       "signals": {
         "direct_interest": 0.79,
         "related_interest": 0.0,
-        "freshness": 0.337,
+        "freshness": 0.334,
         "source_priority": 0.9
       },
       "recommendation_reason": "direct",
@@ -12987,7 +13002,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 1.41,
+      "rank_score": 1.4,
       "matched_interests": [
         "apple_ecosystem"
       ],
@@ -13040,7 +13055,7 @@
       "signals": {
         "direct_interest": 1.8,
         "related_interest": 0.0,
-        "freshness": 0.079,
+        "freshness": 0.076,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -13051,7 +13066,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 1.41,
+      "rank_score": 1.4,
       "matched_interests": [
         "input_devices",
         "maker_projects"
@@ -13106,7 +13121,7 @@
       "signals": {
         "direct_interest": 1.8,
         "related_interest": 0.0,
-        "freshness": 0.021,
+        "freshness": 0.018,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -13117,7 +13132,7 @@
         "signals": 0.0,
         "combinations": 0.0
       },
-      "rank_score": 1.25,
+      "rank_score": 1.24,
       "matched_interests": [
         "input_devices",
         "maker_projects"
@@ -13165,7 +13180,7 @@
       "signals": {
         "direct_interest": 1.25,
         "related_interest": 0.0,
-        "freshness": 0.061,
+        "freshness": 0.059,
         "source_priority": 1.0
       },
       "recommendation_reason": "direct",
@@ -13205,9 +13220,9 @@
     "engine": "argos-translate",
     "source_language": "en",
     "target_language": "ja",
-    "generated_at": "2026-12-24T10:46:14.645171+00:00",
-    "translated_fields": 50,
-    "reused_fields": 314,
+    "generated_at": "2026-12-24T17:52:42.232668+00:00",
+    "translated_fields": 47,
+    "reused_fields": 317,
     "native_japanese_fields": 78,
     "failed_fields": 0
   }
